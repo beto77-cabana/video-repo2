@@ -1,0 +1,154 @@
+{
+  "scenes": {
+    "seg_03": {
+      "sceneId": "tool_stirling",
+      "frames": "1095-1919",
+      "durationSec": 27.5,
+      "sizeBytes": 2527849,
+      "renderStart": 1796448469,
+      "renderEnd": 1796448510,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_01": {
+      "sceneId": "hook",
+      "frames": "0-636",
+      "durationSec": 21.233,
+      "sizeBytes": 1656033,
+      "renderStart": 1796504426,
+      "renderEnd": 1796504496,
+      "srcHash": "d2750a7d9c06ebfcdd3dcf6fc863d56768816cf246d8e574f84904da23c26cb9",
+      "timelineHash": "e0e66aea6e7dbcf5d1804e478a028eb5c7b8e563ac074e324fe15d1f8be3b595"
+    },
+    "seg_02": {
+      "sceneId": "regla",
+      "frames": "637-1094",
+      "durationSec": 15.267,
+      "sizeBytes": 1030828,
+      "renderStart": 1796448444,
+      "renderEnd": 1796448469,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_04": {
+      "sceneId": "tool_ghost",
+      "frames": "1920-2605",
+      "durationSec": 22.867,
+      "sizeBytes": 2104072,
+      "renderStart": 1796448511,
+      "renderEnd": 1796448546,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_05": {
+      "sceneId": "tool_firefly",
+      "frames": "2606-3267",
+      "durationSec": 22.067,
+      "sizeBytes": 2192485,
+      "renderStart": 1796448546,
+      "renderEnd": 1796448581,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_06": {
+      "sceneId": "tool_shelf",
+      "frames": "3268-4019",
+      "durationSec": 25.067,
+      "sizeBytes": 2193157,
+      "renderStart": 1796448581,
+      "renderEnd": 1796448634,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_07": {
+      "sceneId": "tool_navidrome",
+      "frames": "4020-4728",
+      "durationSec": 23.633,
+      "sizeBytes": 2050130,
+      "renderStart": 1796448634,
+      "renderEnd": 1796448672,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_08": {
+      "sceneId": "tool_vault",
+      "frames": "4729-5440",
+      "durationSec": 23.733,
+      "sizeBytes": 2174194,
+      "renderStart": 1796448672,
+      "renderEnd": 1796448711,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_09": {
+      "sceneId": "tool_paperless",
+      "frames": "5441-6192",
+      "durationSec": 25.067,
+      "sizeBytes": 2403214,
+      "renderStart": 1796448711,
+      "renderEnd": 1796448751,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_10": {
+      "sceneId": "tool_hass",
+      "frames": "6193-7017",
+      "durationSec": 27.5,
+      "sizeBytes": 2495831,
+      "renderStart": 1796448751,
+      "renderEnd": 1796448794,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_11": {
+      "sceneId": "tool_jellyfin",
+      "frames": "7018-7821",
+      "durationSec": 26.8,
+      "sizeBytes": 2485366,
+      "renderStart": 1796448795,
+      "renderEnd": 1796448848,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_12": {
+      "sceneId": "tool_nextcloud",
+      "frames": "7822-8811",
+      "durationSec": 33.0,
+      "sizeBytes": 2677580,
+      "renderStart": 1796448848,
+      "renderEnd": 1796448897,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_13": {
+      "sceneId": "verdad",
+      "frames": "8812-9313",
+      "durationSec": 16.733,
+      "sizeBytes": 1112429,
+      "renderStart": 1796448897,
+      "renderEnd": 1796448923,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_14": {
+      "sceneId": "menciones",
+      "frames": "9314-9834",
+      "durationSec": 17.367,
+      "sizeBytes": 1372312,
+      "renderStart": 1796448923,
+      "renderEnd": 1796448950,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    },
+    "seg_15": {
+      "sceneId": "closing",
+      "frames": "9835-10399",
+      "durationSec": 18.833,
+      "sizeBytes": 1945426,
+      "renderStart": 1796448950,
+      "renderEnd": 1796448980,
+      "srcHash": "4575c9b7d3ed1887a990be317f449ed55eef149b5877438b80ca6f78743e1928",
+      "timelineHash": "c1bb1ddf579b448c133b50f3d479f772c7e60d376b922bb3f55b4324154b8ca6"
+    }
+  }
+}

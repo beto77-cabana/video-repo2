@@ -1,0 +1,9292 @@
+{
+ "leadSec": 1.0,
+ "fps": 30,
+ "version": 4,
+ "scenes": [
+  {
+   "id": "hook",
+   "startSec": 0.0,
+   "endSec": 21.22,
+   "durationSec": 21.22,
+   "durationInFrames": 637,
+   "type": "hook",
+   "title": "Hook — Tu vida digital en alquiler",
+   "tool": null,
+   "words": [
+    {
+     "word": "Haz",
+     "start": 1.0,
+     "end": 1.14
+    },
+    {
+     "word": "la",
+     "start": 1.14,
+     "end": 1.28
+    },
+    {
+     "word": "cuenta",
+     "start": 1.28,
+     "end": 1.48
+    },
+    {
+     "word": "de",
+     "start": 1.48,
+     "end": 1.68
+    },
+    {
+     "word": "todo",
+     "start": 1.68,
+     "end": 1.96
+    },
+    {
+     "word": "lo",
+     "start": 1.96,
+     "end": 2.14
+    },
+    {
+     "word": "que",
+     "start": 2.14,
+     "end": 2.26
+    },
+    {
+     "word": "pagas",
+     "start": 2.26,
+     "end": 2.54
+    },
+    {
+     "word": "por",
+     "start": 2.56,
+     "end": 2.68
+    },
+    {
+     "word": "tu",
+     "start": 2.68,
+     "end": 2.78
+    },
+    {
+     "word": "vida",
+     "start": 2.78,
+     "end": 2.98
+    },
+    {
+     "word": "digital.",
+     "start": 2.98,
+     "end": 3.38
+    },
+    {
+     "word": "Veinte",
+     "start": 4.04,
+     "end": 4.22
+    },
+    {
+     "word": "dólares",
+     "start": 4.22,
+     "end": 4.4
+    },
+    {
+     "word": "de",
+     "start": 4.4,
+     "end": 4.68
+    },
+    {
+     "word": "Netflix.",
+     "start": 4.68,
+     "end": 4.86
+    },
+    {
+     "word": "Veinte",
+     "start": 5.54,
+     "end": 5.72
+    },
+    {
+     "word": "de",
+     "start": 5.72,
+     "end": 5.94
+    },
+    {
+     "word": "Spotify",
+     "start": 5.94,
+     "end": 6.22
+    },
+    {
+     "word": "Familiar.",
+     "start": 6.22,
+     "end": 6.72
+    },
+    {
+     "word": "Quince",
+     "start": 7.26,
+     "end": 7.42
+    },
+    {
+     "word": "de",
+     "start": 7.42,
+     "end": 7.68
+    },
+    {
+     "word": "Audible.",
+     "start": 7.68,
+     "end": 7.86
+    },
+    {
+     "word": "Diez",
+     "start": 7.86,
+     "end": 8.6
+    },
+    {
+     "word": "de",
+     "start": 8.6,
+     "end": 8.78
+    },
+    {
+     "word": "Dropbox.",
+     "start": 8.78,
+     "end": 8.98
+    },
+    {
+     "word": "Tres",
+     "start": 9.68,
+     "end": 9.82
+    },
+    {
+     "word": "de",
+     "start": 9.82,
+     "end": 9.98
+    },
+    {
+     "word": "tu",
+     "start": 9.98,
+     "end": 10.04
+    },
+    {
+     "word": "gestor",
+     "start": 10.04,
+     "end": 10.32
+    },
+    {
+     "word": "de",
+     "start": 10.32,
+     "end": 10.4
+    },
+    {
+     "word": "contraseñas.",
+     "start": 10.4,
+     "end": 10.5
+    },
+    {
+     "word": "Ninguno",
+     "start": 11.7,
+     "end": 11.96
+    },
+    {
+     "word": "parece",
+     "start": 11.96,
+     "end": 12.24
+    },
+    {
+     "word": "grave.",
+     "start": 12.24,
+     "end": 12.52
+    },
+    {
+     "word": "Pero",
+     "start": 13.04,
+     "end": 13.16
+    },
+    {
+     "word": "juntos",
+     "start": 13.16,
+     "end": 13.4
+    },
+    {
+     "word": "son",
+     "start": 13.4,
+     "end": 13.62
+    },
+    {
+     "word": "casi",
+     "start": 13.62,
+     "end": 13.78
+    },
+    {
+     "word": "ochenta",
+     "start": 13.78,
+     "end": 14.34
+    },
+    {
+     "word": "dólares",
+     "start": 14.38,
+     "end": 14.9
+    },
+    {
+     "word": "al",
+     "start": 14.9,
+     "end": 15.02
+    },
+    {
+     "word": "mes:",
+     "start": 15.02,
+     "end": 15.18
+    },
+    {
+     "word": "más",
+     "start": 15.64,
+     "end": 15.74
+    },
+    {
+     "word": "de",
+     "start": 15.74,
+     "end": 15.86
+    },
+    {
+     "word": "ochocientos",
+     "start": 15.86,
+     "end": 16.24
+    },
+    {
+     "word": "al",
+     "start": 16.3,
+     "end": 16.74
+    },
+    {
+     "word": "año",
+     "start": 16.74,
+     "end": 16.94
+    },
+    {
+     "word": "en",
+     "start": 17.22,
+     "end": 17.32
+    },
+    {
+     "word": "servicios",
+     "start": 17.32,
+     "end": 17.56
+    },
+    {
+     "word": "que,",
+     "start": 17.56,
+     "end": 17.88
+    },
+    {
+     "word": "en",
+     "start": 18.04,
+     "end": 18.16
+    },
+    {
+     "word": "realidad,",
+     "start": 18.16,
+     "end": 18.46
+    },
+    {
+     "word": "solo",
+     "start": 19.0,
+     "end": 19.1
+    },
+    {
+     "word": "guardan",
+     "start": 19.1,
+     "end": 19.44
+    },
+    {
+     "word": "tus",
+     "start": 19.44,
+     "end": 19.56
+    },
+    {
+     "word": "cosas",
+     "start": 19.56,
+     "end": 19.82
+    },
+    {
+     "word": "en",
+     "start": 19.82,
+     "end": 20.04
+    },
+    {
+     "word": "un",
+     "start": 20.04,
+     "end": 20.14
+    },
+    {
+     "word": "servidor",
+     "start": 20.14,
+     "end": 20.48
+    },
+    {
+     "word": "ajeno.",
+     "start": 20.48,
+     "end": 20.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "hk_title",
+     "type": "title",
+     "group": "titulo",
+     "kind": "titulo",
+     "text": "TU VIDA DIGITAL EN ALQUILER",
+     "color": "#F4F1E8",
+     "x": 96,
+     "y": 96,
+     "width": 1728,
+     "height": 90,
+     "align": "center",
+     "fontSize": 76,
+     "cps": 18,
+     "triggerSec": 0.25,
+     "exitSec": 20.0,
+     "animation": "type+exit",
+     "triggerWord": "(arranque: antes de \"Haz\", voz a 1,0 s)",
+     "triggerWordIndex": 0,
+     "triggerAudioSec": 0.0,
+     "tLocal": 0.25,
+     "exitTLocal": 20.0
+    },
+    {
+     "id": "hk_underline",
+     "type": "underline",
+     "group": "titulo",
+     "color": "#FFD54A",
+     "x": 460,
+     "y": 200,
+     "width": 1000,
+     "height": 16,
+     "animation": "draw",
+     "trigger": "digital",
+     "exitSec": 20.0,
+     "triggerWord": "digital.",
+     "triggerWordIndex": 11,
+     "triggerAudioSec": 1.98,
+     "triggerSec": 2.78,
+     "tLocal": 2.78,
+     "exitTLocal": 20.0
+    },
+    {
+     "id": "hk_gray",
+     "type": "fade",
+     "group": "subtitulo",
+     "text": "La factura anual que nunca sumaste",
+     "color": "#9AA0A6",
+     "x": 96,
+     "y": 222,
+     "width": 1728,
+     "height": 48,
+     "align": "center",
+     "fontSize": 40,
+     "animation": "fade+exit",
+     "trigger": "pagas",
+     "exitWord": "Ninguno",
+     "triggerWord": "pagas",
+     "triggerWordIndex": 7,
+     "triggerAudioSec": 1.26,
+     "triggerSec": 2.06,
+     "tLocal": 2.06,
+     "exitWord_": "Ninguno",
+     "exitSec": 11.5,
+     "exitTLocal": 11.5
+    },
+    {
+     "id": "hk_box",
+     "type": "box",
+     "group": "caja",
+     "color": "#FF6464",
+     "x": 380,
+     "y": 300,
+     "width": 1160,
+     "height": 489,
+     "title": "ESTADO DE CUENTA MENSUAL",
+     "titleColor": "#FF6464",
+     "animation": "draw",
+     "trigger": "cuenta",
+     "triggerWord": "cuenta",
+     "triggerWordIndex": 2,
+     "triggerAudioSec": 0.28,
+     "triggerSec": 1.08,
+     "tLocal": 1.08,
+     "titleAt": "top"
+    },
+    {
+     "id": "hk_item1",
+     "type": "item",
+     "group": "caja",
+     "text": "Netflix — $19.99/mes",
+     "color": "#F4F1E8",
+     "x": 470,
+     "y": 378,
+     "width": 1000,
+     "height": 56,
+     "fontSize": 46,
+     "animation": "type",
+     "trigger": "Netflix",
+     "triggerWord": "vida",
+     "triggerWordIndex": 10,
+     "triggerAudioSec": 1.78,
+     "triggerSec": 2.58,
+     "tLocal": 2.58
+    },
+    {
+     "id": "hk_item2",
+     "type": "item",
+     "group": "caja",
+     "text": "Spotify Familiar — $19.99/mes",
+     "color": "#F4F1E8",
+     "x": 470,
+     "y": 434,
+     "width": 1000,
+     "height": 56,
+     "fontSize": 46,
+     "animation": "type",
+     "trigger": "Spotify",
+     "triggerWord": "Spotify",
+     "triggerWordIndex": 18,
+     "triggerAudioSec": 4.94,
+     "triggerSec": 5.74,
+     "tLocal": 5.74
+    },
+    {
+     "id": "hk_item3",
+     "type": "item",
+     "group": "caja",
+     "text": "Audible — $14.95/mes",
+     "color": "#F4F1E8",
+     "x": 470,
+     "y": 490,
+     "width": 1000,
+     "height": 56,
+     "fontSize": 46,
+     "animation": "type",
+     "trigger": "Audible",
+     "triggerWord": "Audible.",
+     "triggerWordIndex": 22,
+     "triggerAudioSec": 6.68,
+     "triggerSec": 7.48,
+     "tLocal": 7.48
+    },
+    {
+     "id": "hk_item4",
+     "type": "item",
+     "group": "caja",
+     "text": "Dropbox — $9.99/mes",
+     "color": "#F4F1E8",
+     "x": 470,
+     "y": 546,
+     "width": 1000,
+     "height": 56,
+     "fontSize": 46,
+     "animation": "type",
+     "trigger": "Dropbox",
+     "triggerWord": "Dropbox.",
+     "triggerWordIndex": 25,
+     "triggerAudioSec": 7.78,
+     "triggerSec": 8.58,
+     "tLocal": 8.58
+    },
+    {
+     "id": "hk_item5",
+     "type": "item",
+     "group": "caja",
+     "text": "Gestor de contraseñas — $2.99/mes",
+     "color": "#F4F1E8",
+     "x": 470,
+     "y": 602,
+     "width": 1000,
+     "height": 56,
+     "fontSize": 46,
+     "animation": "type",
+     "trigger": "contraseñas",
+     "triggerWord": "contraseñas.",
+     "triggerWordIndex": 31,
+     "triggerAudioSec": 9.4,
+     "triggerSec": 10.2,
+     "tLocal": 10.2
+    },
+    {
+     "id": "hk_separator",
+     "type": "separator",
+     "group": "caja",
+     "color": "#F4F1E8",
+     "x": 940,
+     "y": 668,
+     "width": 520,
+     "height": 8,
+     "animation": "draw",
+     "trigger": "Pero",
+     "triggerWord": "Pero",
+     "triggerWordIndex": 35,
+     "triggerAudioSec": 12.04,
+     "triggerSec": 12.84,
+     "tLocal": 12.84
+    },
+    {
+     "id": "hk_total",
+     "type": "text",
+     "group": "caja",
+     "kind": "titulo",
+     "text": "$80 USD/MES",
+     "color": "#FF6464",
+     "x": 940,
+     "y": 678,
+     "width": 520,
+     "height": 88,
+     "align": "right",
+     "fontSize": 69,
+     "pop": true,
+     "centerInk": true,
+     "inkEstimate": 63,
+     "animation": "type+pop (tinta centrada en zona, centerInk)",
+     "trigger": "ochenta",
+     "triggerWord": "ochenta",
+     "triggerWordIndex": 39,
+     "triggerAudioSec": 12.78,
+     "triggerSec": 13.58,
+     "tLocal": 13.58
+    },
+    {
+     "id": "hk_ninguno_support",
+     "type": "separator",
+     "group": "nota",
+     "color": "#FFD54A",
+     "triggerDelay": -0.25,
+     "x": 410,
+     "y": 849,
+     "width": 540,
+     "height": 6,
+     "animation": "draw-soporte (brief 9)",
+     "trigger": "Ninguno",
+     "triggerWord": "Ninguno",
+     "triggerWordIndex": 32,
+     "triggerAudioSec": 10.7,
+     "triggerSec": 11.25,
+     "tLocal": 11.25
+    },
+    {
+     "id": "hk_ninguno",
+     "type": "text",
+     "group": "nota",
+     "kind": "titulo",
+     "text": "NINGUNO PARECE GRAVE…",
+     "color": "#F4F1E8",
+     "triggerDelay": 0.3,
+     "x": 400,
+     "y": 793,
+     "width": 560,
+     "height": 48,
+     "fontSize": 40,
+     "animation": "type+exit",
+     "trigger": "Ninguno",
+     "exitWord": "ochocientos",
+     "triggerWord": "Ninguno",
+     "triggerWordIndex": 32,
+     "triggerAudioSec": 10.7,
+     "triggerSec": 11.8,
+     "tLocal": 11.8,
+     "exitWord_": "ochocientos",
+     "exitSec": 15.66,
+     "exitTLocal": 15.66
+    },
+    {
+     "id": "hk_ellipse",
+     "type": "ellipse",
+     "group": "elipse",
+     "color": "#FF6464",
+     "x": 1052,
+     "y": 789,
+     "width": 752,
+     "height": 66,
+     "animation": "draw",
+     "trigger": "ochocientos",
+     "triggerWord": "ochocientos",
+     "triggerWordIndex": 45,
+     "triggerAudioSec": 14.86,
+     "triggerSec": 15.66,
+     "tLocal": 15.66
+    },
+    {
+     "id": "hk_ovaltext",
+     "type": "text",
+     "group": "elipse",
+     "kind": "titulo",
+     "text": "MÁS DE $800 USD/AÑO",
+     "color": "#48D6E8",
+     "x": 1052,
+     "y": 797,
+     "width": 752,
+     "height": 52,
+     "align": "center",
+     "fontSize": 46,
+     "animation": "type-desde-60%-del-trazo",
+     "trigger": "ochocientos",
+     "triggerDelay": 0.33,
+     "triggerWord": "ochocientos",
+     "triggerWordIndex": 45,
+     "triggerAudioSec": 14.86,
+     "triggerSec": 15.99,
+     "tLocal": 15.99
+    },
+    {
+     "id": "hk_strike1",
+     "type": "strike",
+     "group": "caja",
+     "color": "#FF6464",
+     "x": 440,
+     "y": 400,
+     "width": 490,
+     "height": -10,
+     "animation": "draw-LR-STRIKE_SEC",
+     "triggerSec": 17.5,
+     "triggerWord": "(escalón fijo: la narración no repite los servicios)",
+     "triggerWordIndex": null,
+     "triggerAudioSec": null,
+     "tLocal": 17.5
+    },
+    {
+     "id": "hk_strike2",
+     "type": "strike",
+     "group": "caja",
+     "color": "#FF6464",
+     "x": 440,
+     "y": 456,
+     "width": 670,
+     "height": -10,
+     "animation": "draw-LR-STRIKE_SEC",
+     "triggerSec": 17.75,
+     "triggerWord": "(escalón fijo: la narración no repite los servicios)",
+     "triggerWordIndex": null,
+     "triggerAudioSec": null,
+     "tLocal": 17.75
+    },
+    {
+     "id": "hk_strike3",
+     "type": "strike",
+     "group": "caja",
+     "color": "#FF6464",
+     "x": 440,
+     "y": 512,
+     "width": 480,
+     "height": -10,
+     "animation": "draw-LR-STRIKE_SEC",
+     "triggerSec": 18.0,
+     "triggerWord": "(escalón fijo: la narración no repite los servicios)",
+     "triggerWordIndex": null,
+     "triggerAudioSec": null,
+     "tLocal": 18.0
+    },
+    {
+     "id": "hk_strike4",
+     "type": "strike",
+     "group": "caja",
+     "color": "#FF6464",
+     "x": 440,
+     "y": 568,
+     "width": 470,
+     "height": -10,
+     "animation": "draw-LR-STRIKE_SEC",
+     "triggerSec": 18.25,
+     "triggerWord": "(escalón fijo: la narración no repite los servicios)",
+     "triggerWordIndex": null,
+     "triggerAudioSec": null,
+     "tLocal": 18.25
+    },
+    {
+     "id": "hk_strike5",
+     "type": "strike",
+     "group": "caja",
+     "color": "#FF6464",
+     "x": 440,
+     "y": 624,
+     "width": 680,
+     "height": -10,
+     "animation": "draw-LR-STRIKE_SEC",
+     "triggerSec": 18.5,
+     "triggerWord": "(escalón fijo: la narración no repite los servicios)",
+     "triggerWordIndex": null,
+     "triggerAudioSec": null,
+     "tLocal": 18.5
+    },
+    {
+     "id": "hk_server",
+     "type": "server",
+     "group": "servidor",
+     "color": "#F4F1E8",
+     "x": 1572,
+     "y": 420,
+     "width": 240,
+     "height": 160,
+     "label": "SERVIDOR\nAJENO",
+     "arrowFrom": [
+      1560,
+      500
+     ],
+     "arrowTo": [
+      1568,
+      500
+     ],
+     "animation": "draw",
+     "trigger": "guardan",
+     "triggerWord": "guardan",
+     "triggerWordIndex": 54,
+     "triggerAudioSec": 18.1,
+     "triggerSec": 18.9,
+     "tLocal": 18.9
+    },
+    {
+     "id": "hk_teaser",
+     "type": "fade",
+     "group": "teaser",
+     "kind": "titulo",
+     "text": "¿Y SI FUERA TUYO?",
+     "color": "#FFD54A",
+     "x": 96,
+     "y": 218,
+     "width": 1728,
+     "height": 56,
+     "align": "center",
+     "fontSize": 48,
+     "animation": "fade",
+     "trigger": "guardan",
+     "triggerWord": "guardan",
+     "triggerWordIndex": 54,
+     "triggerAudioSec": 18.1,
+     "triggerSec": 18.9,
+     "tLocal": 18.9
+    }
+   ]
+  },
+  {
+   "id": "regla",
+   "startSec": 21.22,
+   "endSec": 36.5,
+   "durationSec": 15.28,
+   "durationInFrames": 458,
+   "type": "regla",
+   "title": "La regla — tu propio servidor",
+   "tool": null,
+   "words": [
+    {
+     "word": "Hoy",
+     "start": 21.52,
+     "end": 21.62
+    },
+    {
+     "word": "te",
+     "start": 21.62,
+     "end": 21.74
+    },
+    {
+     "word": "muestro",
+     "start": 21.74,
+     "end": 22.04
+    },
+    {
+     "word": "diez",
+     "start": 22.04,
+     "end": 22.3
+    },
+    {
+     "word": "repositorios",
+     "start": 22.3,
+     "end": 23.0
+    },
+    {
+     "word": "de",
+     "start": 23.0,
+     "end": 23.16
+    },
+    {
+     "word": "código",
+     "start": 23.16,
+     "end": 23.34
+    },
+    {
+     "word": "abierto",
+     "start": 23.34,
+     "end": 23.76
+    },
+    {
+     "word": "que",
+     "start": 23.8,
+     "end": 23.96
+    },
+    {
+     "word": "reemplazan",
+     "start": 23.96,
+     "end": 24.4
+    },
+    {
+     "word": "casi",
+     "start": 24.5,
+     "end": 24.66
+    },
+    {
+     "word": "toda",
+     "start": 24.66,
+     "end": 25.04
+    },
+    {
+     "word": "esa",
+     "start": 25.04,
+     "end": 25.32
+    },
+    {
+     "word": "factura.",
+     "start": 25.32,
+     "end": 25.54
+    },
+    {
+     "word": "La",
+     "start": 26.34,
+     "end": 26.44
+    },
+    {
+     "word": "regla",
+     "start": 26.44,
+     "end": 26.68
+    },
+    {
+     "word": "es",
+     "start": 26.68,
+     "end": 26.78
+    },
+    {
+     "word": "simple:",
+     "start": 26.78,
+     "end": 26.96
+    },
+    {
+     "word": "si",
+     "start": 27.52,
+     "end": 27.62
+    },
+    {
+     "word": "el",
+     "start": 27.62,
+     "end": 27.7
+    },
+    {
+     "word": "servicio",
+     "start": 27.7,
+     "end": 28.04
+    },
+    {
+     "word": "es",
+     "start": 28.04,
+     "end": 28.2
+    },
+    {
+     "word": "solo",
+     "start": 28.2,
+     "end": 28.36
+    },
+    {
+     "word": "software",
+     "start": 28.36,
+     "end": 28.8
+    },
+    {
+     "word": "corriendo",
+     "start": 28.8,
+     "end": 29.24
+    },
+    {
+     "word": "en",
+     "start": 29.24,
+     "end": 29.36
+    },
+    {
+     "word": "un",
+     "start": 29.36,
+     "end": 29.44
+    },
+    {
+     "word": "servidor,",
+     "start": 29.44,
+     "end": 29.8
+    },
+    {
+     "word": "ese",
+     "start": 30.18,
+     "end": 30.34
+    },
+    {
+     "word": "servidor",
+     "start": 30.34,
+     "end": 30.72
+    },
+    {
+     "word": "puede",
+     "start": 30.72,
+     "end": 30.94
+    },
+    {
+     "word": "ser",
+     "start": 30.94,
+     "end": 31.18
+    },
+    {
+     "word": "el",
+     "start": 31.18,
+     "end": 31.28
+    },
+    {
+     "word": "tuyo.",
+     "start": 31.28,
+     "end": 31.38
+    },
+    {
+     "word": "Y",
+     "start": 32.02,
+     "end": 32.12
+    },
+    {
+     "word": "uno",
+     "start": 32.12,
+     "end": 32.22
+    },
+    {
+     "word": "privado",
+     "start": 32.22,
+     "end": 32.58
+    },
+    {
+     "word": "cuesta",
+     "start": 32.76,
+     "end": 32.86
+    },
+    {
+     "word": "menos",
+     "start": 32.86,
+     "end": 33.02
+    },
+    {
+     "word": "de",
+     "start": 33.02,
+     "end": 33.22
+    },
+    {
+     "word": "diez",
+     "start": 33.22,
+     "end": 33.52
+    },
+    {
+     "word": "dólares",
+     "start": 33.52,
+     "end": 33.7
+    },
+    {
+     "word": "al",
+     "start": 33.7,
+     "end": 33.96
+    },
+    {
+     "word": "mes.",
+     "start": 33.96,
+     "end": 34.1
+    },
+    {
+     "word": "Empecemos",
+     "start": 34.74,
+     "end": 35.08
+    },
+    {
+     "word": "por",
+     "start": 35.08,
+     "end": 35.32
+    },
+    {
+     "word": "el",
+     "start": 35.32,
+     "end": 35.42
+    },
+    {
+     "word": "número",
+     "start": 35.42,
+     "end": 35.56
+    },
+    {
+     "word": "diez.",
+     "start": 35.56,
+     "end": 35.76
+    }
+   ],
+   "elements": [
+    {
+     "id": "s2_title",
+     "type": "header",
+     "group": "marco",
+     "text": "LA REGLA ES SIMPLE",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "underlineW": 640,
+     "trigger": "Hoy",
+     "triggerWord": "Hoy",
+     "triggerWordIndex": 61,
+     "triggerAudioSec": 20.52,
+     "triggerSec": 21.32,
+     "tLocal": 0.1
+    },
+    {
+     "id": "s2_box",
+     "type": "box",
+     "group": "caja",
+     "color": "#62D98B",
+     "x": 480,
+     "y": 300,
+     "width": 960,
+     "height": 380,
+     "title": "TU PROPIO SERVIDOR",
+     "titleColor": "#62D98B",
+     "animation": "draw",
+     "trigger": "simple",
+     "triggerWord": "simple:",
+     "triggerWordIndex": 78,
+     "triggerAudioSec": 25.78,
+     "triggerSec": 26.58,
+     "tLocal": 5.36,
+     "titleAt": "top"
+    },
+    {
+     "id": "s2_sosten_caja",
+     "type": "separator",
+     "group": "caja",
+     "color": "#FFD54A",
+     "x": 660,
+     "y": 376,
+     "width": 600,
+     "height": 6,
+     "animation": "draw-sostén (C-18: hueco 26,6-29,2)",
+     "trigger": "servicio",
+     "triggerWord": "servicio",
+     "triggerWordIndex": 81,
+     "triggerAudioSec": 26.7,
+     "triggerSec": 27.5,
+     "tLocal": 6.28
+    },
+    {
+     "id": "s2_check1",
+     "type": "bullet",
+     "group": "caja",
+     "text": "Si es software en un servidor, el servidor es tuyo",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 560,
+     "y": 392,
+     "width": 820,
+     "height": 52,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "servidor",
+     "triggerWord": "solo",
+     "triggerWordIndex": 83,
+     "triggerAudioSec": 27.2,
+     "triggerSec": 28.0,
+     "tLocal": 6.78
+    },
+    {
+     "id": "s2_check2",
+     "type": "bullet",
+     "group": "caja",
+     "text": "Un servidor privado: menos de $10 USD/MES",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 560,
+     "y": 470,
+     "width": 820,
+     "height": 52,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "privado",
+     "triggerWord": "privado",
+     "triggerWordIndex": 97,
+     "triggerAudioSec": 31.22,
+     "triggerSec": 32.02,
+     "tLocal": 10.8
+    },
+    {
+     "id": "s2_lock_body",
+     "type": "box",
+     "group": "candado",
+     "color": "#F4F1E8",
+     "x": 1520,
+     "y": 560,
+     "width": 200,
+     "height": 140,
+     "animation": "draw",
+     "trigger": "tuyo",
+     "triggerWord": "tuyo.",
+     "triggerWordIndex": 94,
+     "triggerAudioSec": 30.28,
+     "triggerSec": 31.08,
+     "tLocal": 9.86
+    },
+    {
+     "id": "s2_lock_arc",
+     "type": "ellipse",
+     "group": "candado",
+     "color": "#F4F1E8",
+     "x": 1560,
+     "y": 500,
+     "width": 120,
+     "height": 70,
+     "animation": "draw",
+     "trigger": "tuyo",
+     "triggerWord": "tuyo.",
+     "triggerWordIndex": 94,
+     "triggerAudioSec": 30.28,
+     "triggerSec": 31.08,
+     "tLocal": 9.86
+    },
+    {
+     "id": "s2_lock_text",
+     "type": "text",
+     "group": "candado",
+     "kind": "titulo",
+     "text": "SOBERANÍA",
+     "color": "#FFD54A",
+     "x": 1470,
+     "y": 726,
+     "width": 300,
+     "height": 44,
+     "align": "center",
+     "fontSize": 38,
+     "animation": "type",
+     "trigger": "tuyo",
+     "triggerWord": "tuyo.",
+     "triggerWordIndex": 94,
+     "triggerAudioSec": 30.28,
+     "triggerSec": 31.08,
+     "tLocal": 9.86
+    },
+    {
+     "id": "s2_arrow",
+     "type": "arrow",
+     "group": "anuncio",
+     "color": "#FFD54A",
+     "items": [
+      [
+       1180,
+       745,
+       1440,
+       740
+      ]
+     ],
+     "animation": "draw",
+     "trigger": "Empecemos",
+     "triggerWord": "Empecemos",
+     "triggerWordIndex": 105,
+     "triggerAudioSec": 33.74,
+     "triggerSec": 34.54,
+     "tLocal": 13.32
+    },
+    {
+     "id": "s2_arrow_text",
+     "type": "text",
+     "group": "anuncio",
+     "kind": "titulo",
+     "text": "EMPECEMOS POR EL TOP 10",
+     "color": "#FFD54A",
+     "x": 960,
+     "y": 690,
+     "width": 560,
+     "height": 44,
+     "align": "right",
+     "fontSize": 40,
+     "animation": "type",
+     "trigger": "Empecemos",
+     "triggerWord": "Empecemos",
+     "triggerWordIndex": 105,
+     "triggerAudioSec": 33.74,
+     "triggerSec": 34.54,
+     "tLocal": 13.32
+    },
+    {
+     "id": "regla_sosten_0",
+     "type": "separator",
+     "group": "marco",
+     "color": "#FFD54A",
+     "x": 110,
+     "y": 170,
+     "width": 400,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "de",
+     "triggerWordIndex": 66,
+     "triggerAudioSec": 22.0,
+     "triggerSec": 23.0,
+     "tLocal": 1.78
+    },
+    {
+     "id": "regla_sosten_1",
+     "type": "separator",
+     "group": "marco",
+     "color": "#FFD54A",
+     "x": 110,
+     "y": 170,
+     "width": 400,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "casi",
+     "triggerWordIndex": 71,
+     "triggerAudioSec": 23.5,
+     "triggerSec": 24.5,
+     "tLocal": 3.28
+    },
+    {
+     "id": "regla_tgap_0",
+     "type": "separator",
+     "group": "caja",
+     "color": "#FFD54A",
+     "x": 614,
+     "y": 436,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "servidor,",
+     "triggerWordIndex": 88,
+     "triggerAudioSec": 28.44,
+     "triggerSec": 29.44,
+     "tLocal": 8.22
+    }
+   ]
+  },
+  {
+   "id": "tool_stirling",
+   "startSec": 36.5,
+   "endSec": 64.0,
+   "durationSec": 27.5,
+   "durationInFrames": 825,
+   "type": "tool",
+   "title": "TOP 10 · Stirling-PDF vs Adobe Acrobat Pro",
+   "tool": "Stirling-PDF",
+   "words": [
+    {
+     "word": "Número",
+     "start": 36.8,
+     "end": 36.98
+    },
+    {
+     "word": "diez:",
+     "start": 36.98,
+     "end": 37.86
+    },
+    {
+     "word": "Stirling",
+     "start": 37.86,
+     "end": 38.04
+    },
+    {
+     "word": "PDF.",
+     "start": 38.04,
+     "end": 38.16
+    },
+    {
+     "word": "Casi",
+     "start": 38.82,
+     "end": 38.94
+    },
+    {
+     "word": "noventa",
+     "start": 39.132,
+     "end": 39.324
+    },
+    {
+     "word": "y",
+     "start": 39.324,
+     "end": 39.516
+    },
+    {
+     "word": "ocho",
+     "start": 39.516,
+     "end": 39.708
+    },
+    {
+     "word": "mil",
+     "start": 39.708,
+     "end": 39.9
+    },
+    {
+     "word": "estrellas.",
+     "start": 39.9,
+     "end": 40.04
+    },
+    {
+     "word": "Es",
+     "start": 40.96,
+     "end": 41.06
+    },
+    {
+     "word": "el",
+     "start": 41.06,
+     "end": 41.1
+    },
+    {
+     "word": "reemplazo",
+     "start": 41.1,
+     "end": 41.38
+    },
+    {
+     "word": "de",
+     "start": 41.38,
+     "end": 41.54
+    },
+    {
+     "word": "Adobe",
+     "start": 41.54,
+     "end": 41.74
+    },
+    {
+     "word": "Acrobat",
+     "start": 41.74,
+     "end": 42.14
+    },
+    {
+     "word": "Pro,",
+     "start": 42.24,
+     "end": 42.36
+    },
+    {
+     "word": "que",
+     "start": 42.36,
+     "end": 42.52
+    },
+    {
+     "word": "cuesta",
+     "start": 42.52,
+     "end": 42.78
+    },
+    {
+     "word": "veintidós",
+     "start": 42.927,
+     "end": 43.107
+    },
+    {
+     "word": "dólares",
+     "start": 43.107,
+     "end": 43.253
+    },
+    {
+     "word": "al",
+     "start": 43.253,
+     "end": 43.68
+    },
+    {
+     "word": "mes.",
+     "start": 43.68,
+     "end": 43.82
+    },
+    {
+     "word": "Divides,",
+     "start": 44.46,
+     "end": 44.8
+    },
+    {
+     "word": "fusionas,",
+     "start": 45.1,
+     "end": 45.58
+    },
+    {
+     "word": "comprimes,",
+     "start": 45.84,
+     "end": 46.28
+    },
+    {
+     "word": "conviertes",
+     "start": 46.68,
+     "end": 47.16
+    },
+    {
+     "word": "y",
+     "start": 47.16,
+     "end": 47.34
+    },
+    {
+     "word": "aplicas",
+     "start": 47.52,
+     "end": 47.7
+    },
+    {
+     "word": "reconocimiento",
+     "start": 47.7,
+     "end": 48.32
+    },
+    {
+     "word": "óptico",
+     "start": 48.48,
+     "end": 48.76
+    },
+    {
+     "word": "de",
+     "start": 48.76,
+     "end": 48.88
+    },
+    {
+     "word": "caracteres",
+     "start": 48.92,
+     "end": 49.38
+    },
+    {
+     "word": "a",
+     "start": 49.38,
+     "end": 49.52
+    },
+    {
+     "word": "cualquier",
+     "start": 49.62,
+     "end": 49.84
+    },
+    {
+     "word": "documento.",
+     "start": 49.84,
+     "end": 50.48
+    },
+    {
+     "word": "Todo",
+     "start": 51.0,
+     "end": 51.12
+    },
+    {
+     "word": "en",
+     "start": 51.12,
+     "end": 51.28
+    },
+    {
+     "word": "tu",
+     "start": 51.28,
+     "end": 51.36
+    },
+    {
+     "word": "propio",
+     "start": 51.42,
+     "end": 51.58
+    },
+    {
+     "word": "navegador,",
+     "start": 51.58,
+     "end": 51.98
+    },
+    {
+     "word": "sin",
+     "start": 52.32,
+     "end": 52.42
+    },
+    {
+     "word": "que",
+     "start": 52.42,
+     "end": 52.54
+    },
+    {
+     "word": "un",
+     "start": 52.54,
+     "end": 52.66
+    },
+    {
+     "word": "solo",
+     "start": 52.66,
+     "end": 52.84
+    },
+    {
+     "word": "archivo",
+     "start": 52.84,
+     "end": 53.18
+    },
+    {
+     "word": "salga",
+     "start": 53.18,
+     "end": 53.46
+    },
+    {
+     "word": "de",
+     "start": 53.46,
+     "end": 53.58
+    },
+    {
+     "word": "tu",
+     "start": 53.58,
+     "end": 53.68
+    },
+    {
+     "word": "computadora.",
+     "start": 53.74,
+     "end": 54.18
+    },
+    {
+     "word": "Instala",
+     "start": 54.78,
+     "end": 55.08
+    },
+    {
+     "word": "con",
+     "start": 55.08,
+     "end": 55.3
+    },
+    {
+     "word": "Docker",
+     "start": 55.3,
+     "end": 55.48
+    },
+    {
+     "word": "en",
+     "start": 55.48,
+     "end": 55.7
+    },
+    {
+     "word": "dos",
+     "start": 55.7,
+     "end": 55.84
+    },
+    {
+     "word": "minutos,",
+     "start": 55.84,
+     "end": 56.12
+    },
+    {
+     "word": "ofrece",
+     "start": 56.72,
+     "end": 56.82
+    },
+    {
+     "word": "más",
+     "start": 56.82,
+     "end": 57.02
+    },
+    {
+     "word": "de",
+     "start": 57.02,
+     "end": 57.12
+    },
+    {
+     "word": "cincuenta",
+     "start": 57.12,
+     "end": 57.38
+    },
+    {
+     "word": "operaciones,",
+     "start": 57.38,
+     "end": 57.88
+    },
+    {
+     "word": "y",
+     "start": 58.18,
+     "end": 58.26
+    },
+    {
+     "word": "hasta",
+     "start": 58.26,
+     "end": 58.38
+    },
+    {
+     "word": "corrige",
+     "start": 58.54,
+     "end": 58.74
+    },
+    {
+     "word": "la",
+     "start": 58.74,
+     "end": 58.88
+    },
+    {
+     "word": "rotación",
+     "start": 58.88,
+     "end": 59.24
+    },
+    {
+     "word": "de",
+     "start": 59.24,
+     "end": 59.34
+    },
+    {
+     "word": "páginas",
+     "start": 59.34,
+     "end": 59.7
+    },
+    {
+     "word": "escaneadas.",
+     "start": 59.7,
+     "end": 60.12
+    },
+    {
+     "word": "Son",
+     "start": 60.7,
+     "end": 60.82
+    },
+    {
+     "word": "doscientos",
+     "start": 60.82,
+     "end": 61.067
+    },
+    {
+     "word": "sesenta",
+     "start": 61.067,
+     "end": 61.138
+    },
+    {
+     "word": "dólares",
+     "start": 61.24,
+     "end": 61.88
+    },
+    {
+     "word": "al",
+     "start": 61.88,
+     "end": 62.12
+    },
+    {
+     "word": "año",
+     "start": 62.12,
+     "end": 62.32
+    },
+    {
+     "word": "que",
+     "start": 62.32,
+     "end": 62.48
+    },
+    {
+     "word": "vuelven",
+     "start": 62.48,
+     "end": 62.8
+    },
+    {
+     "word": "a",
+     "start": 62.8,
+     "end": 62.88
+    },
+    {
+     "word": "tu",
+     "start": 62.88,
+     "end": 62.98
+    },
+    {
+     "word": "bolsillo.",
+     "start": 62.98,
+     "end": 63.14
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 10 · STIRLING-PDF",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "98.0k ⭐",
+     "right2": "vs ADOBE ACROBAT PRO · ~$22/MES",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 110,
+     "triggerAudioSec": 35.8,
+     "triggerSec": 36.6,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 1,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "diez",
+     "triggerWord": "diez:",
+     "triggerWordIndex": 111,
+     "triggerAudioSec": 35.98,
+     "triggerSec": 36.78,
+     "tLocal": 0.28
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/stirling-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Stirling",
+     "exitWord": "estrellas",
+     "triggerWord": "Stirling",
+     "triggerWordIndex": 112,
+     "triggerAudioSec": 36.86,
+     "triggerSec": 37.66,
+     "tLocal": 1.16,
+     "exitWord_": "estrellas.",
+     "exitSec": 39.7,
+     "exitTLocal": 3.2
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/stirling-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "navegador",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 119,
+     "triggerAudioSec": 38.9,
+     "triggerSec": 40.067,
+     "tLocal": 3.567,
+     "exitWord_": "navegador,",
+     "exitSec": 51.38,
+     "exitTLocal": 14.88
+    },
+    {
+     "id": "tl_repo_mini",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 986,
+     "y": 210,
+     "width": 790,
+     "height": 230,
+     "asset": "assets/repos/stirling-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "navegador",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "Docker",
+     "exitDelay": -0.36666666666666664,
+     "triggerWord": "navegador,",
+     "triggerWordIndex": 150,
+     "triggerAudioSec": 50.58,
+     "triggerSec": 51.747,
+     "tLocal": 15.247,
+     "exitWord_": "Docker",
+     "exitSec": 54.733,
+     "exitTLocal": 18.233
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Divide, fusiona, comprime y convierte PDFs",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 50,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "Divides",
+     "exitWord": "Docker",
+     "triggerWord": "Divides,",
+     "triggerWordIndex": 133,
+     "triggerAudioSec": 43.46,
+     "triggerSec": 44.26,
+     "tLocal": 7.76,
+     "exitWord_": "Docker",
+     "exitSec": 55.1,
+     "exitTLocal": 18.6
+    },
+    {
+     "id": "tl_b1_support",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 282,
+     "width": 380,
+     "height": 6,
+     "animation": "draw-sostén",
+     "trigger": "fusionas",
+     "exitWord": "Docker",
+     "triggerWord": "fusionas,",
+     "triggerWordIndex": 134,
+     "triggerAudioSec": 44.1,
+     "triggerSec": 44.9,
+     "tLocal": 8.4,
+     "exitWord_": "Docker",
+     "exitSec": 55.1,
+     "exitTLocal": 18.6
+    },
+    {
+     "id": "tl_b2_support",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 362,
+     "width": 180,
+     "height": 6,
+     "animation": "draw-sostén",
+     "trigger": "documento",
+     "exitWord": "Docker",
+     "triggerWord": "documento.",
+     "triggerWordIndex": 145,
+     "triggerAudioSec": 48.84,
+     "triggerSec": 49.64,
+     "tLocal": 13.14,
+     "exitWord_": "Docker",
+     "exitSec": 55.1,
+     "exitTLocal": 18.6
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "OCR en tu navegador, sin subir nada",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 300,
+     "width": 860,
+     "height": 50,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "reconocimiento",
+     "exitWord": "Docker",
+     "exitDelay": 0.06,
+     "triggerWord": "reconocimiento",
+     "triggerWordIndex": 139,
+     "triggerAudioSec": 46.7,
+     "triggerSec": 47.5,
+     "tLocal": 11.0,
+     "exitWord_": "Docker",
+     "exitSec": 55.16,
+     "exitTLocal": 18.66
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Nada sale de tu computadora",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 96,
+     "y": 380,
+     "width": 860,
+     "height": 50,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "archivo",
+     "exitWord": "Docker",
+     "exitDelay": 0.12,
+     "triggerWord": "archivo",
+     "triggerWordIndex": 155,
+     "triggerAudioSec": 51.84,
+     "triggerSec": 52.64,
+     "tLocal": 16.14,
+     "exitWord_": "Docker",
+     "exitSec": 55.22,
+     "exitTLocal": 18.72
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · SUBES PDF LOCAL",
+      "2 · STIRLING EN TU SERVIDOR",
+      "3 · DESCARGAS SIN NUBE"
+     ],
+     "trigger": "Docker",
+     "triggerWord": "Docker",
+     "triggerWordIndex": 162,
+     "triggerAudioSec": 54.3,
+     "triggerSec": 55.1,
+     "tLocal": 18.6
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "50+ herramientas en un solo contenedor",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 50,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "cincuenta",
+     "triggerWord": "cincuenta",
+     "triggerWordIndex": 169,
+     "triggerAudioSec": 56.12,
+     "triggerSec": 56.92,
+     "tLocal": 20.42
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "$264 USD/AÑO",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "doscientos",
+     "triggerWord": "doscientos",
+     "triggerWordIndex": 180,
+     "triggerAudioSec": 59.82,
+     "triggerSec": 60.62,
+     "tLocal": 24.12
+    },
+    {
+     "id": "tool_stirling_sosten_0",
+     "type": "separator",
+     "group": "stars",
+     "color": "#FFD54A",
+     "x": 170,
+     "y": 684,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "reemplazo",
+     "triggerWordIndex": 122,
+     "triggerAudioSec": 40.1,
+     "triggerSec": 41.1,
+     "tLocal": 4.6,
+     "exitSec": 51.38,
+     "exitTLocal": 14.88
+    },
+    {
+     "id": "tool_stirling_sosten_1",
+     "type": "separator",
+     "group": "stars",
+     "color": "#FFD54A",
+     "x": 170,
+     "y": 684,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "Pro,",
+     "triggerWordIndex": 126,
+     "triggerAudioSec": 41.24,
+     "triggerSec": 42.24,
+     "tLocal": 5.74,
+     "exitSec": 51.38,
+     "exitTLocal": 14.88
+    },
+    {
+     "id": "tool_stirling_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 262,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "la",
+     "triggerWordIndex": 174,
+     "triggerAudioSec": 57.74,
+     "triggerSec": 58.74,
+     "tLocal": 22.24
+    }
+   ]
+  },
+  {
+   "id": "tool_ghost",
+   "startSec": 64.0,
+   "endSec": 86.86,
+   "durationSec": 22.86,
+   "durationInFrames": 686,
+   "type": "tool",
+   "title": "TOP 9 · Ghost vs Substack",
+   "tool": "Ghost",
+   "words": [
+    {
+     "word": "Número",
+     "start": 64.3,
+     "end": 64.46
+    },
+    {
+     "word": "nueve:",
+     "start": 64.46,
+     "end": 64.64
+    },
+    {
+     "word": "Ghost.",
+     "start": 65.02,
+     "end": 65.3
+    },
+    {
+     "word": "Casi",
+     "start": 65.88,
+     "end": 66.04
+    },
+    {
+     "word": "cincuenta",
+     "start": 66.212,
+     "end": 66.392
+    },
+    {
+     "word": "y",
+     "start": 66.392,
+     "end": 66.564
+    },
+    {
+     "word": "seis",
+     "start": 66.564,
+     "end": 66.736
+    },
+    {
+     "word": "mil",
+     "start": 66.736,
+     "end": 66.908
+    },
+    {
+     "word": "estrellas.",
+     "start": 66.908,
+     "end": 67.26
+    },
+    {
+     "word": "Substack",
+     "start": 68.02,
+     "end": 68.24
+    },
+    {
+     "word": "te",
+     "start": 68.24,
+     "end": 68.38
+    },
+    {
+     "word": "cobra",
+     "start": 68.44,
+     "end": 68.56
+    },
+    {
+     "word": "el",
+     "start": 68.56,
+     "end": 68.74
+    },
+    {
+     "word": "diez",
+     "start": 68.74,
+     "end": 69.22
+    },
+    {
+     "word": "por",
+     "start": 69.22,
+     "end": 69.4
+    },
+    {
+     "word": "ciento",
+     "start": 69.4,
+     "end": 69.58
+    },
+    {
+     "word": "de",
+     "start": 69.58,
+     "end": 69.76
+    },
+    {
+     "word": "todo",
+     "start": 69.76,
+     "end": 69.94
+    },
+    {
+     "word": "lo",
+     "start": 69.94,
+     "end": 69.96
+    },
+    {
+     "word": "que",
+     "start": 69.96,
+     "end": 70.06
+    },
+    {
+     "word": "ganes",
+     "start": 70.06,
+     "end": 70.32
+    },
+    {
+     "word": "por",
+     "start": 70.36,
+     "end": 70.46
+    },
+    {
+     "word": "escribir.",
+     "start": 70.46,
+     "end": 70.68
+    },
+    {
+     "word": "Ghost",
+     "start": 71.34,
+     "end": 71.48
+    },
+    {
+     "word": "es",
+     "start": 71.48,
+     "end": 71.66
+    },
+    {
+     "word": "la",
+     "start": 71.66,
+     "end": 71.78
+    },
+    {
+     "word": "plataforma",
+     "start": 71.78,
+     "end": 72.14
+    },
+    {
+     "word": "de",
+     "start": 72.14,
+     "end": 72.34
+    },
+    {
+     "word": "publicación",
+     "start": 72.34,
+     "end": 72.82
+    },
+    {
+     "word": "completa:",
+     "start": 72.82,
+     "end": 73.16
+    },
+    {
+     "word": "tu",
+     "start": 73.74,
+     "end": 73.82
+    },
+    {
+     "word": "blog,",
+     "start": 73.82,
+     "end": 74.04
+    },
+    {
+     "word": "tus",
+     "start": 74.46,
+     "end": 74.58
+    },
+    {
+     "word": "newsletters,",
+     "start": 74.58,
+     "end": 75.14
+    },
+    {
+     "word": "tus",
+     "start": 75.46,
+     "end": 75.54
+    },
+    {
+     "word": "membresías",
+     "start": 75.54,
+     "end": 75.92
+    },
+    {
+     "word": "pagas,",
+     "start": 75.92,
+     "end": 76.32
+    },
+    {
+     "word": "todo",
+     "start": 76.7,
+     "end": 76.78
+    },
+    {
+     "word": "en",
+     "start": 76.78,
+     "end": 76.98
+    },
+    {
+     "word": "tu",
+     "start": 76.98,
+     "end": 77.1
+    },
+    {
+     "word": "propio",
+     "start": 77.1,
+     "end": 77.4
+    },
+    {
+     "word": "dominio",
+     "start": 77.4,
+     "end": 77.88
+    },
+    {
+     "word": "y",
+     "start": 77.94,
+     "end": 78.04
+    },
+    {
+     "word": "sin",
+     "start": 78.04,
+     "end": 78.2
+    },
+    {
+     "word": "comisión.",
+     "start": 78.2,
+     "end": 78.6
+    },
+    {
+     "word": "Editor",
+     "start": 79.26,
+     "end": 79.36
+    },
+    {
+     "word": "moderno,",
+     "start": 79.36,
+     "end": 79.96
+    },
+    {
+     "word": "temas",
+     "start": 80.4,
+     "end": 80.52
+    },
+    {
+     "word": "profesionales,",
+     "start": 80.52,
+     "end": 81.48
+    },
+    {
+     "word": "y",
+     "start": 81.56,
+     "end": 81.66
+    },
+    {
+     "word": "estadísticas",
+     "start": 81.66,
+     "end": 82.16
+    },
+    {
+     "word": "sin",
+     "start": 82.24,
+     "end": 82.4
+    },
+    {
+     "word": "rastreadores",
+     "start": 82.4,
+     "end": 82.9
+    },
+    {
+     "word": "de",
+     "start": 82.9,
+     "end": 83.1
+    },
+    {
+     "word": "terceros.",
+     "start": 83.1,
+     "end": 83.2
+    },
+    {
+     "word": "Tus",
+     "start": 83.98,
+     "end": 84.06
+    },
+    {
+     "word": "suscriptores",
+     "start": 84.06,
+     "end": 84.56
+    },
+    {
+     "word": "son",
+     "start": 84.56,
+     "end": 84.76
+    },
+    {
+     "word": "tuyos,",
+     "start": 84.76,
+     "end": 85.22
+    },
+    {
+     "word": "y",
+     "start": 85.22,
+     "end": 85.44
+    },
+    {
+     "word": "tu",
+     "start": 85.44,
+     "end": 85.52
+    },
+    {
+     "word": "negocio",
+     "start": 85.52,
+     "end": 85.86
+    },
+    {
+     "word": "también.",
+     "start": 85.86,
+     "end": 86.14
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 9 · GHOST",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "56.0k ⭐",
+     "right2": "vs SUBSTACK · 10% DE TUS INGRESOS",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 190,
+     "triggerAudioSec": 63.3,
+     "triggerSec": 64.1,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 9,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Ghost",
+     "triggerWord": "Ghost.",
+     "triggerWordIndex": 192,
+     "triggerAudioSec": 64.02,
+     "triggerSec": 64.82,
+     "tLocal": 0.82
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/ghost-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Ghost",
+     "exitWord": "estrellas",
+     "triggerWord": "Ghost.",
+     "triggerWordIndex": 192,
+     "triggerAudioSec": 64.02,
+     "triggerSec": 64.82,
+     "tLocal": 0.82,
+     "exitWord_": "estrellas.",
+     "exitSec": 66.708,
+     "exitTLocal": 2.708
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/ghost-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "plataforma",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 198,
+     "triggerAudioSec": 65.908,
+     "triggerSec": 67.075,
+     "tLocal": 3.075,
+     "exitWord_": "plataforma",
+     "exitSec": 71.58,
+     "exitTLocal": 7.58
+    },
+    {
+     "id": "tl_product",
+     "type": "productcard",
+     "group": "producto",
+     "x": 984,
+     "y": 210,
+     "width": 824,
+     "height": 486,
+     "mainAsset": "assets/repos/ghost-product-main.png",
+     "animation": "frame+fade+scale; producto real del README",
+     "trigger": "plataforma",
+     "triggerWord": "plataforma",
+     "triggerWordIndex": 216,
+     "triggerAudioSec": 70.78,
+     "triggerSec": 71.58,
+     "tLocal": 7.58
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Blog + newsletter + membresías pagas",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "blog",
+     "exitWord": "suscriptores",
+     "exitDelay": -0.2,
+     "triggerWord": "blog,",
+     "triggerWordIndex": 221,
+     "triggerAudioSec": 72.82,
+     "triggerSec": 73.62,
+     "tLocal": 9.62,
+     "exitWord_": "suscriptores",
+     "exitSec": 82.7,
+     "exitTLocal": 18.7
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Publicas en tu propio dominio",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "dominio",
+     "exitWord": "suscriptores",
+     "exitDelay": -0.14,
+     "triggerWord": "dominio",
+     "triggerWordIndex": 231,
+     "triggerAudioSec": 76.4,
+     "triggerSec": 77.2,
+     "tLocal": 13.2,
+     "exitWord_": "suscriptores",
+     "exitSec": 82.76,
+     "exitTLocal": 18.76
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Diseño profesional sin código",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "Editor",
+     "exitWord": "suscriptores",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "Editor",
+     "triggerWordIndex": 235,
+     "triggerAudioSec": 78.26,
+     "triggerSec": 79.06,
+     "tLocal": 15.06,
+     "exitWord_": "suscriptores",
+     "exitSec": 82.82,
+     "exitTLocal": 18.82
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Cero comisión: tus ingresos son tuyos",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 96,
+     "y": 445,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "comisión",
+     "exitWord": "suscriptores",
+     "exitDelay": -0.4,
+     "triggerWord": "comisión.",
+     "triggerWordIndex": 234,
+     "triggerAudioSec": 77.2,
+     "triggerSec": 78.0,
+     "tLocal": 14.0,
+     "exitWord_": "suscriptores",
+     "exitSec": 82.5,
+     "exitTLocal": 18.5
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · ESCRIBES",
+      "2 · TU DOMINIO / TU MARCA",
+      "3 · MEMBRESÍAS SIN COMISIÓN"
+     ],
+     "trigger": "suscriptores",
+     "triggerWord": "terceros.",
+     "triggerWordIndex": 244,
+     "triggerAudioSec": 82.1,
+     "triggerSec": 82.9,
+     "tLocal": 18.9
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "EL 10% DE TODO LO QUE GANES",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "negocio",
+     "triggerWord": "suscriptores",
+     "triggerWordIndex": 246,
+     "triggerAudioSec": 83.06,
+     "triggerSec": 83.86,
+     "tLocal": 19.86
+    },
+    {
+     "id": "tool_ghost_sosten_0",
+     "type": "separator",
+     "group": "stars",
+     "color": "#FFD54A",
+     "x": 170,
+     "y": 684,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "te",
+     "triggerWordIndex": 200,
+     "triggerAudioSec": 67.24,
+     "triggerSec": 68.24,
+     "tLocal": 4.24,
+     "exitSec": 71.58,
+     "exitTLocal": 7.58
+    },
+    {
+     "id": "tool_ghost_sosten_1",
+     "type": "separator",
+     "group": "stars",
+     "color": "#FFD54A",
+     "x": 170,
+     "y": 684,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "ciento",
+     "triggerWordIndex": 205,
+     "triggerAudioSec": 68.4,
+     "triggerSec": 69.4,
+     "tLocal": 5.4,
+     "exitSec": 71.58,
+     "exitTLocal": 7.58
+    },
+    {
+     "id": "tool_ghost_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 264,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "tus",
+     "triggerWordIndex": 224,
+     "triggerAudioSec": 74.46,
+     "triggerSec": 75.46,
+     "tLocal": 11.46,
+     "exitSec": 82.7,
+     "exitTLocal": 18.7
+    },
+    {
+     "id": "tool_ghost_tgap_1",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 489,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "profesionales,",
+     "triggerWordIndex": 238,
+     "triggerAudioSec": 79.52,
+     "triggerSec": 80.52,
+     "tLocal": 16.52,
+     "exitSec": 82.5,
+     "exitTLocal": 18.5
+    }
+   ]
+  },
+  {
+   "id": "tool_firefly",
+   "startSec": 86.86,
+   "endSec": 108.92,
+   "durationSec": 22.06,
+   "durationInFrames": 662,
+   "type": "tool",
+   "title": "TOP 8 · Firefly III vs YNAB",
+   "tool": "Firefly III",
+   "words": [
+    {
+     "word": "Número",
+     "start": 87.16,
+     "end": 87.36
+    },
+    {
+     "word": "ocho:",
+     "start": 87.36,
+     "end": 87.52
+    },
+    {
+     "word": "Firefly",
+     "start": 87.98,
+     "end": 88.42
+    },
+    {
+     "word": "tres.",
+     "start": 88.42,
+     "end": 88.68
+    },
+    {
+     "word": "Más",
+     "start": 89.2,
+     "end": 89.32
+    },
+    {
+     "word": "de",
+     "start": 89.32,
+     "end": 89.44
+    },
+    {
+     "word": "veinticinco",
+     "start": 89.687,
+     "end": 89.933
+    },
+    {
+     "word": "mil",
+     "start": 89.933,
+     "end": 90.18
+    },
+    {
+     "word": "estrellas.",
+     "start": 90.18,
+     "end": 90.28
+    },
+    {
+     "word": "Es",
+     "start": 91.1,
+     "end": 91.24
+    },
+    {
+     "word": "tu",
+     "start": 91.24,
+     "end": 91.3
+    },
+    {
+     "word": "presupuesto",
+     "start": 91.36,
+     "end": 91.74
+    },
+    {
+     "word": "personal:",
+     "start": 91.74,
+     "end": 92.18
+    },
+    {
+     "word": "el",
+     "start": 92.7,
+     "end": 92.82
+    },
+    {
+     "word": "reemplazo",
+     "start": 92.82,
+     "end": 93.2
+    },
+    {
+     "word": "de",
+     "start": 93.2,
+     "end": 93.38
+    },
+    {
+     "word": "YNAB,",
+     "start": 93.65,
+     "end": 93.92
+    },
+    {
+     "word": "que",
+     "start": 93.92,
+     "end": 94.1
+    },
+    {
+     "word": "cuesta",
+     "start": 94.1,
+     "end": 94.46
+    },
+    {
+     "word": "ciento",
+     "start": 94.46,
+     "end": 94.676
+    },
+    {
+     "word": "diez",
+     "start": 94.676,
+     "end": 94.734
+    },
+    {
+     "word": "dólares",
+     "start": 94.82,
+     "end": 95.26
+    },
+    {
+     "word": "al",
+     "start": 95.26,
+     "end": 95.5
+    },
+    {
+     "word": "año.",
+     "start": 95.5,
+     "end": 95.66
+    },
+    {
+     "word": "Importas",
+     "start": 96.26,
+     "end": 96.64
+    },
+    {
+     "word": "tus",
+     "start": 96.64,
+     "end": 96.76
+    },
+    {
+     "word": "extractos",
+     "start": 96.8,
+     "end": 97.3
+    },
+    {
+     "word": "bancarios,",
+     "start": 97.3,
+     "end": 97.76
+    },
+    {
+     "word": "creas",
+     "start": 98.06,
+     "end": 98.28
+    },
+    {
+     "word": "reglas",
+     "start": 98.38,
+     "end": 98.56
+    },
+    {
+     "word": "automáticas,",
+     "start": 98.56,
+     "end": 99.06
+    },
+    {
+     "word": "y",
+     "start": 99.56,
+     "end": 99.66
+    },
+    {
+     "word": "ves",
+     "start": 99.66,
+     "end": 99.76
+    },
+    {
+     "word": "exactamente",
+     "start": 99.76,
+     "end": 100.38
+    },
+    {
+     "word": "a",
+     "start": 100.38,
+     "end": 100.9
+    },
+    {
+     "word": "dónde",
+     "start": 100.9,
+     "end": 101.08
+    },
+    {
+     "word": "se",
+     "start": 101.08,
+     "end": 101.28
+    },
+    {
+     "word": "va",
+     "start": 101.28,
+     "end": 101.38
+    },
+    {
+     "word": "tu",
+     "start": 101.38,
+     "end": 101.5
+    },
+    {
+     "word": "dinero.",
+     "start": 101.5,
+     "end": 101.74
+    },
+    {
+     "word": "Cuentas,",
+     "start": 102.4,
+     "end": 102.78
+    },
+    {
+     "word": "deudas",
+     "start": 103.22,
+     "end": 103.6
+    },
+    {
+     "word": "y",
+     "start": 103.86,
+     "end": 103.96
+    },
+    {
+     "word": "metas",
+     "start": 103.96,
+     "end": 104.2
+    },
+    {
+     "word": "de",
+     "start": 104.2,
+     "end": 104.32
+    },
+    {
+     "word": "ahorro",
+     "start": 104.32,
+     "end": 104.58
+    },
+    {
+     "word": "en",
+     "start": 104.58,
+     "end": 104.74
+    },
+    {
+     "word": "un",
+     "start": 104.74,
+     "end": 104.84
+    },
+    {
+     "word": "tablero",
+     "start": 104.84,
+     "end": 105.2
+    },
+    {
+     "word": "que",
+     "start": 105.2,
+     "end": 105.3
+    },
+    {
+     "word": "solo",
+     "start": 105.3,
+     "end": 105.54
+    },
+    {
+     "word": "tú",
+     "start": 105.54,
+     "end": 105.8
+    },
+    {
+     "word": "puedes",
+     "start": 105.92,
+     "end": 106.06
+    },
+    {
+     "word": "ver.",
+     "start": 106.06,
+     "end": 106.16
+    },
+    {
+     "word": "Presupuesto",
+     "start": 106.8,
+     "end": 107.12
+    },
+    {
+     "word": "claro,",
+     "start": 107.12,
+     "end": 107.38
+    },
+    {
+     "word": "cero",
+     "start": 107.82,
+     "end": 107.94
+    },
+    {
+     "word": "suscripción.",
+     "start": 107.94,
+     "end": 108.04
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 8 · FIREFLY III",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "25.4k ⭐",
+     "right2": "vs YNAB · $110/AÑO",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 253,
+     "triggerAudioSec": 86.16,
+     "triggerSec": 86.96,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 8,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Firefly",
+     "triggerWord": "Firefly",
+     "triggerWordIndex": 255,
+     "triggerAudioSec": 86.98,
+     "triggerSec": 87.78,
+     "tLocal": 0.92
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/firefly-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Firefly",
+     "exitWord": "estrellas",
+     "triggerWord": "Firefly",
+     "triggerWordIndex": 255,
+     "triggerAudioSec": 86.98,
+     "triggerSec": 87.78,
+     "tLocal": 0.92,
+     "exitWord_": "estrellas.",
+     "exitSec": 89.98,
+     "exitTLocal": 3.12
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/firefly-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "YNAB",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 261,
+     "triggerAudioSec": 89.18,
+     "triggerSec": 90.347,
+     "tLocal": 3.487,
+     "exitWord_": "YNAB,",
+     "exitSec": 93.45,
+     "exitTLocal": 6.59
+    },
+    {
+     "id": "tl_repo_mini",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 984,
+     "y": 210,
+     "width": 790,
+     "height": 230,
+     "asset": "assets/repos/firefly-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "presupuesto",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "tablero",
+     "exitDelay": 0.0,
+     "triggerWord": "presupuesto",
+     "triggerWordIndex": 264,
+     "triggerAudioSec": 90.36,
+     "triggerSec": 91.527,
+     "tLocal": 4.667,
+     "exitWord_": "tablero",
+     "exitSec": 104.64,
+     "exitTLocal": 17.78,
+     "pulseTLocal": 6.79,
+     "pulseSec": 93.65,
+     "pulseTriggerWord": "YNAB,",
+     "pulseTriggerWordIndex": 269
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Presupuestos con reglas automáticas",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "Importas",
+     "exitWord": "tablero",
+     "exitDelay": -0.2,
+     "triggerWord": "Importas",
+     "triggerWordIndex": 277,
+     "triggerAudioSec": 95.26,
+     "triggerSec": 96.06,
+     "tLocal": 9.2,
+     "exitWord_": "tablero",
+     "exitSec": 104.44,
+     "exitTLocal": 17.58
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Importación de extractos bancarios",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "extractos",
+     "exitWord": "tablero",
+     "exitDelay": -0.14,
+     "triggerWord": "extractos",
+     "triggerWordIndex": 279,
+     "triggerAudioSec": 95.8,
+     "triggerSec": 96.6,
+     "tLocal": 9.74,
+     "exitWord_": "tablero",
+     "exitSec": 104.5,
+     "exitTLocal": 17.64
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Reportes y gráficos en tu servidor",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "dinero",
+     "exitWord": "tablero",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "dinero.",
+     "triggerWordIndex": 292,
+     "triggerAudioSec": 100.5,
+     "triggerSec": 101.3,
+     "tLocal": 14.44,
+     "exitWord_": "tablero",
+     "exitSec": 104.56,
+     "exitTLocal": 17.7
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Finanzas claras sin suscripción anual",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 1010,
+     "y": 500,
+     "width": 776,
+     "height": 54,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "suscripción",
+     "triggerWord": "tablero",
+     "triggerWordIndex": 301,
+     "triggerAudioSec": 103.84,
+     "triggerSec": 104.64,
+     "tLocal": 17.78
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · EXTRACTO BANCARIO",
+      "2 · REGLAS AUTOMÁTICAS",
+      "3 · PRESUPUESTO CLARO"
+     ],
+     "trigger": "tablero",
+     "triggerWord": "tablero",
+     "triggerWordIndex": 301,
+     "triggerAudioSec": 103.84,
+     "triggerSec": 104.64,
+     "tLocal": 17.78
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "$110 USD/AÑO",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "claro",
+     "triggerWord": "claro,",
+     "triggerWordIndex": 308,
+     "triggerAudioSec": 106.12,
+     "triggerSec": 106.92,
+     "tLocal": 20.06
+    },
+    {
+     "id": "tool_firefly_tgap_1",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 339,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "automáticas,",
+     "triggerWordIndex": 283,
+     "triggerAudioSec": 97.56,
+     "triggerSec": 98.56,
+     "tLocal": 11.7,
+     "exitSec": 104.5,
+     "exitTLocal": 17.64
+    },
+    {
+     "id": "tool_firefly_tgap_2",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 414,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "deudas",
+     "triggerWordIndex": 294,
+     "triggerAudioSec": 102.22,
+     "triggerSec": 103.22,
+     "tLocal": 16.36,
+     "exitSec": 104.56,
+     "exitTLocal": 17.7
+    },
+    {
+     "id": "tool_firefly_tgap_3",
+     "type": "separator",
+     "group": "repo",
+     "color": "#FFD54A",
+     "x": 1044,
+     "y": 434,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "YNAB,",
+     "triggerWordIndex": 269,
+     "triggerAudioSec": 92.65,
+     "triggerSec": 93.65,
+     "tLocal": 6.79,
+     "exitSec": 104.64,
+     "exitTLocal": 17.78
+    }
+   ]
+  },
+  {
+   "id": "tool_shelf",
+   "startSec": 108.92,
+   "endSec": 134.0,
+   "durationSec": 25.08,
+   "durationInFrames": 752,
+   "type": "tool",
+   "title": "TOP 7 · Audiobookshelf vs Audible",
+   "tool": "Audiobookshelf",
+   "words": [
+    {
+     "word": "Número",
+     "start": 109.22,
+     "end": 109.4
+    },
+    {
+     "word": "siete:",
+     "start": 109.4,
+     "end": 110.72
+    },
+    {
+     "word": "Audiobookshelf.",
+     "start": 111.06,
+     "end": 111.4
+    },
+    {
+     "word": "Más",
+     "start": 111.4,
+     "end": 111.7
+    },
+    {
+     "word": "de",
+     "start": 111.7,
+     "end": 111.84
+    },
+    {
+     "word": "quince",
+     "start": 111.84,
+     "end": 112.28
+    },
+    {
+     "word": "mil",
+     "start": 112.28,
+     "end": 112.353
+    },
+    {
+     "word": "estrellas.",
+     "start": 112.5,
+     "end": 113.04
+    },
+    {
+     "word": "Audible",
+     "start": 113.53,
+     "end": 114.02
+    },
+    {
+     "word": "cobra",
+     "start": 114.02,
+     "end": 114.3
+    },
+    {
+     "word": "quince",
+     "start": 114.3,
+     "end": 114.54
+    },
+    {
+     "word": "dólares",
+     "start": 114.54,
+     "end": 114.84
+    },
+    {
+     "word": "al",
+     "start": 114.84,
+     "end": 115.1
+    },
+    {
+     "word": "mes.",
+     "start": 115.1,
+     "end": 115.18
+    },
+    {
+     "word": "Audiobookshelf",
+     "start": 116.02,
+     "end": 116.72
+    },
+    {
+     "word": "es",
+     "start": 116.72,
+     "end": 116.96
+    },
+    {
+     "word": "tu",
+     "start": 116.96,
+     "end": 117.08
+    },
+    {
+     "word": "audiolibrería:",
+     "start": 117.22,
+     "end": 117.82
+    },
+    {
+     "word": "guardas",
+     "start": 118.48,
+     "end": 118.8
+    },
+    {
+     "word": "tus",
+     "start": 118.8,
+     "end": 118.9
+    },
+    {
+     "word": "audiolibros",
+     "start": 118.9,
+     "end": 119.54
+    },
+    {
+     "word": "y",
+     "start": 119.54,
+     "end": 119.62
+    },
+    {
+     "word": "podcasts",
+     "start": 119.62,
+     "end": 120.0
+    },
+    {
+     "word": "en",
+     "start": 120.16,
+     "end": 120.34
+    },
+    {
+     "word": "tu",
+     "start": 120.34,
+     "end": 120.4
+    },
+    {
+     "word": "servidor,",
+     "start": 120.44,
+     "end": 120.78
+    },
+    {
+     "word": "y",
+     "start": 120.78,
+     "end": 121.24
+    },
+    {
+     "word": "su",
+     "start": 121.24,
+     "end": 121.38
+    },
+    {
+     "word": "app",
+     "start": 121.38,
+     "end": 121.5
+    },
+    {
+     "word": "móvil",
+     "start": 121.5,
+     "end": 121.72
+    },
+    {
+     "word": "sincroniza",
+     "start": 121.72,
+     "end": 122.2
+    },
+    {
+     "word": "tu",
+     "start": 122.2,
+     "end": 122.36
+    },
+    {
+     "word": "progreso",
+     "start": 122.44,
+     "end": 122.8
+    },
+    {
+     "word": "en",
+     "start": 122.8,
+     "end": 122.96
+    },
+    {
+     "word": "todos",
+     "start": 122.96,
+     "end": 123.32
+    },
+    {
+     "word": "tus",
+     "start": 123.32,
+     "end": 123.56
+    },
+    {
+     "word": "dispositivos.",
+     "start": 123.56,
+     "end": 123.9
+    },
+    {
+     "word": "Detecta",
+     "start": 125.32,
+     "end": 125.42
+    },
+    {
+     "word": "capítulos",
+     "start": 125.42,
+     "end": 125.76
+    },
+    {
+     "word": "automáticamente",
+     "start": 125.76,
+     "end": 126.5
+    },
+    {
+     "word": "y",
+     "start": 126.5,
+     "end": 126.68
+    },
+    {
+     "word": "crea",
+     "start": 126.73,
+     "end": 126.91
+    },
+    {
+     "word": "marcadores",
+     "start": 126.91,
+     "end": 127.18
+    },
+    {
+     "word": "al",
+     "start": 127.18,
+     "end": 127.38
+    },
+    {
+     "word": "instante.",
+     "start": 127.38,
+     "end": 127.72
+    },
+    {
+     "word": "Audiolibros",
+     "start": 128.52,
+     "end": 129.08
+    },
+    {
+     "word": "tuyos,",
+     "start": 129.18,
+     "end": 129.5
+    },
+    {
+     "word": "para",
+     "start": 129.6,
+     "end": 129.7
+    },
+    {
+     "word": "siempre.",
+     "start": 129.7,
+     "end": 130.0
+    },
+    {
+     "word": "Son",
+     "start": 130.56,
+     "end": 130.68
+    },
+    {
+     "word": "ciento",
+     "start": 130.904,
+     "end": 131.128
+    },
+    {
+     "word": "setenta",
+     "start": 131.128,
+     "end": 131.352
+    },
+    {
+     "word": "y",
+     "start": 131.352,
+     "end": 131.576
+    },
+    {
+     "word": "nueve",
+     "start": 131.576,
+     "end": 131.8
+    },
+    {
+     "word": "dólares",
+     "start": 131.8,
+     "end": 132.06
+    },
+    {
+     "word": "al",
+     "start": 132.06,
+     "end": 132.28
+    },
+    {
+     "word": "año",
+     "start": 132.28,
+     "end": 132.48
+    },
+    {
+     "word": "que",
+     "start": 132.48,
+     "end": 132.6
+    },
+    {
+     "word": "se",
+     "start": 132.6,
+     "end": 132.72
+    },
+    {
+     "word": "quedan",
+     "start": 132.78,
+     "end": 132.94
+    },
+    {
+     "word": "contigo.",
+     "start": 132.94,
+     "end": 133.04
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 7 · AUDIOBOOKSHELF",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "15.2k ⭐",
+     "right2": "vs AUDIBLE · $14.95/MES",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 311,
+     "triggerAudioSec": 108.22,
+     "triggerSec": 109.02,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 7,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Audiobookshelf",
+     "triggerWord": "Audiobookshelf.",
+     "triggerWordIndex": 313,
+     "triggerAudioSec": 110.06,
+     "triggerSec": 110.86,
+     "tLocal": 1.94
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/shelf-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Audiobookshelf",
+     "exitWord": "estrellas",
+     "triggerWord": "Audiobookshelf.",
+     "triggerWordIndex": 313,
+     "triggerAudioSec": 110.06,
+     "triggerSec": 110.86,
+     "tLocal": 1.94,
+     "exitWord_": "estrellas.",
+     "exitSec": 112.3,
+     "exitTLocal": 3.38
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/shelf-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "audiolibrería",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 318,
+     "triggerAudioSec": 111.5,
+     "triggerSec": 112.667,
+     "tLocal": 3.747,
+     "exitWord_": "audiolibrería:",
+     "exitSec": 117.02,
+     "exitTLocal": 8.1
+    },
+    {
+     "id": "tl_product",
+     "type": "productcard",
+     "group": "producto",
+     "x": 984,
+     "y": 210,
+     "width": 824,
+     "height": 486,
+     "mainAsset": "assets/repos/shelf-product-main.png",
+     "animation": "frame+fade+scale; producto real del README",
+     "trigger": "audiolibrería",
+     "menuAsset": "assets/repos/shelf-product-focus.png",
+     "menuWord": "Detecta",
+     "exitWord": "tuyos",
+     "exitDelay": -0.3,
+     "triggerWord": "audiolibrería:",
+     "triggerWordIndex": 328,
+     "triggerAudioSec": 116.22,
+     "triggerSec": 117.02,
+     "tLocal": 8.1,
+     "exitWord_": "tuyos,",
+     "exitSec": 128.68,
+     "menuTriggerWord": "Detecta",
+     "menuTriggerWordIndex": 348,
+     "menuSec": 125.12,
+     "exitTLocal": 19.76,
+     "menuTLocal": 16.2
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Audiolibros y podcasts en tu servidor",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "guardas",
+     "exitWord": "tuyos",
+     "exitDelay": -0.2,
+     "triggerWord": "guardas",
+     "triggerWordIndex": 329,
+     "triggerAudioSec": 117.48,
+     "triggerSec": 118.28,
+     "tLocal": 9.36,
+     "exitWord_": "tuyos,",
+     "exitSec": 128.78,
+     "exitTLocal": 19.86
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "App móvil con progreso sincronizado",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "móvil",
+     "exitWord": "tuyos",
+     "exitDelay": -0.14,
+     "triggerWord": "móvil",
+     "triggerWordIndex": 340,
+     "triggerAudioSec": 120.5,
+     "triggerSec": 121.3,
+     "tLocal": 12.38,
+     "exitWord_": "tuyos,",
+     "exitSec": 128.84,
+     "exitTLocal": 19.92
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Respaldo automático desde el teléfono",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "Detecta",
+     "exitWord": "tuyos",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "Detecta",
+     "triggerWordIndex": 348,
+     "triggerAudioSec": 124.32,
+     "triggerSec": 125.12,
+     "tLocal": 16.2,
+     "exitWord_": "tuyos,",
+     "exitSec": 128.9,
+     "exitTLocal": 19.98
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Tus audiolibros son tuyos, para siempre",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 1010,
+     "y": 500,
+     "width": 776,
+     "height": 54,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "siempre",
+     "triggerWord": "siempre.",
+     "triggerWordIndex": 359,
+     "triggerAudioSec": 128.7,
+     "triggerSec": 129.5,
+     "tLocal": 20.58
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · AUDIOLIBROS PROPIOS",
+      "2 · SERVIDOR EN CASA",
+      "3 · TODOS TUS DISPOSITIVOS"
+     ],
+     "trigger": "tuyos",
+     "triggerWord": "tuyos,",
+     "triggerWordIndex": 357,
+     "triggerAudioSec": 128.18,
+     "triggerSec": 128.98,
+     "tLocal": 20.06
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "$179 USD/AÑO",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "ciento",
+     "triggerWord": "ciento",
+     "triggerWordIndex": 361,
+     "triggerAudioSec": 129.904,
+     "triggerSec": 130.704,
+     "tLocal": 21.784
+    },
+    {
+     "id": "tool_shelf_sosten_0",
+     "type": "separator",
+     "group": "stars",
+     "color": "#FFD54A",
+     "x": 170,
+     "y": 684,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "cobra",
+     "triggerWordIndex": 320,
+     "triggerAudioSec": 113.02,
+     "triggerSec": 114.02,
+     "tLocal": 5.1,
+     "exitSec": 117.02,
+     "exitTLocal": 8.1
+    },
+    {
+     "id": "tool_shelf_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 264,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "podcasts",
+     "triggerWordIndex": 333,
+     "triggerAudioSec": 118.62,
+     "triggerSec": 119.62,
+     "tLocal": 10.7,
+     "exitSec": 128.78,
+     "exitTLocal": 19.86
+    },
+    {
+     "id": "tool_shelf_tgap_1",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 339,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "todos",
+     "triggerWordIndex": 345,
+     "triggerAudioSec": 121.96,
+     "triggerSec": 122.96,
+     "tLocal": 14.04,
+     "exitSec": 128.84,
+     "exitTLocal": 19.92
+    },
+    {
+     "id": "tool_shelf_tgap_2",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 414,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "marcadores",
+     "triggerWordIndex": 353,
+     "triggerAudioSec": 125.91,
+     "triggerSec": 126.91,
+     "tLocal": 17.99,
+     "exitSec": 128.9,
+     "exitTLocal": 19.98
+    }
+   ]
+  },
+  {
+   "id": "tool_navidrome",
+   "startSec": 134.0,
+   "endSec": 157.62,
+   "durationSec": 23.62,
+   "durationInFrames": 709,
+   "type": "tool",
+   "title": "TOP 6 · Navidrome vs Spotify",
+   "tool": "Navidrome",
+   "words": [
+    {
+     "word": "Número",
+     "start": 134.3,
+     "end": 134.5
+    },
+    {
+     "word": "seis:",
+     "start": 134.5,
+     "end": 135.78
+    },
+    {
+     "word": "Navidrome.",
+     "start": 136.23,
+     "end": 136.68
+    },
+    {
+     "word": "Más",
+     "start": 136.68,
+     "end": 136.84
+    },
+    {
+     "word": "de",
+     "start": 136.84,
+     "end": 136.96
+    },
+    {
+     "word": "veinticinco",
+     "start": 137.207,
+     "end": 137.453
+    },
+    {
+     "word": "mil",
+     "start": 137.453,
+     "end": 137.7
+    },
+    {
+     "word": "estrellas.",
+     "start": 137.7,
+     "end": 138.02
+    },
+    {
+     "word": "Para",
+     "start": 139.06,
+     "end": 139.18
+    },
+    {
+     "word": "los",
+     "start": 139.18,
+     "end": 139.34
+    },
+    {
+     "word": "audiófilos:",
+     "start": 139.34,
+     "end": 139.74
+    },
+    {
+     "word": "tu",
+     "start": 140.6,
+     "end": 140.7
+    },
+    {
+     "word": "biblioteca",
+     "start": 140.7,
+     "end": 141.16
+    },
+    {
+     "word": "de",
+     "start": 141.16,
+     "end": 141.28
+    },
+    {
+     "word": "música",
+     "start": 141.28,
+     "end": 141.46
+    },
+    {
+     "word": "en",
+     "start": 141.46,
+     "end": 141.66
+    },
+    {
+     "word": "FLAC",
+     "start": 141.77,
+     "end": 141.95
+    },
+    {
+     "word": "transmitida",
+     "start": 141.95,
+     "end": 142.44
+    },
+    {
+     "word": "desde",
+     "start": 142.44,
+     "end": 142.62
+    },
+    {
+     "word": "tu",
+     "start": 142.62,
+     "end": 142.86
+    },
+    {
+     "word": "propia",
+     "start": 142.96,
+     "end": 143.12
+    },
+    {
+     "word": "nube,",
+     "start": 143.12,
+     "end": 143.38
+    },
+    {
+     "word": "sin",
+     "start": 143.84,
+     "end": 144.0
+    },
+    {
+     "word": "compresión",
+     "start": 144.0,
+     "end": 144.54
+    },
+    {
+     "word": "y",
+     "start": 144.54,
+     "end": 144.78
+    },
+    {
+     "word": "sin",
+     "start": 144.84,
+     "end": 145.08
+    },
+    {
+     "word": "anuncios.",
+     "start": 145.08,
+     "end": 145.32
+    },
+    {
+     "word": "Escanea",
+     "start": 145.873,
+     "end": 146.427
+    },
+    {
+     "word": "tu",
+     "start": 146.427,
+     "end": 146.98
+    },
+    {
+     "word": "colección",
+     "start": 146.98,
+     "end": 147.26
+    },
+    {
+     "word": "en",
+     "start": 147.26,
+     "end": 147.4
+    },
+    {
+     "word": "segundos,",
+     "start": 147.4,
+     "end": 147.74
+    },
+    {
+     "word": "crea",
+     "start": 148.26,
+     "end": 148.42
+    },
+    {
+     "word": "listas",
+     "start": 148.42,
+     "end": 148.68
+    },
+    {
+     "word": "de",
+     "start": 148.68,
+     "end": 148.76
+    },
+    {
+     "word": "reproducción",
+     "start": 148.76,
+     "end": 149.16
+    },
+    {
+     "word": "inteligentes,",
+     "start": 149.16,
+     "end": 149.72
+    },
+    {
+     "word": "y",
+     "start": 149.72,
+     "end": 150.2
+    },
+    {
+     "word": "funciona",
+     "start": 150.2,
+     "end": 150.46
+    },
+    {
+     "word": "con",
+     "start": 150.46,
+     "end": 150.72
+    },
+    {
+     "word": "casi",
+     "start": 150.72,
+     "end": 150.98
+    },
+    {
+     "word": "cualquier",
+     "start": 151.16,
+     "end": 151.26
+    },
+    {
+     "word": "reproductor",
+     "start": 151.26,
+     "end": 151.9
+    },
+    {
+     "word": "del",
+     "start": 151.9,
+     "end": 152.04
+    },
+    {
+     "word": "mercado.",
+     "start": 152.04,
+     "end": 152.36
+    },
+    {
+     "word": "Spotify",
+     "start": 153.0,
+     "end": 153.28
+    },
+    {
+     "word": "Familiar",
+     "start": 153.3,
+     "end": 153.72
+    },
+    {
+     "word": "cuesta",
+     "start": 153.72,
+     "end": 154.02
+    },
+    {
+     "word": "veinte",
+     "start": 154.02,
+     "end": 154.24
+    },
+    {
+     "word": "dólares",
+     "start": 154.24,
+     "end": 154.56
+    },
+    {
+     "word": "al",
+     "start": 154.56,
+     "end": 154.72
+    },
+    {
+     "word": "mes.",
+     "start": 154.72,
+     "end": 154.84
+    },
+    {
+     "word": "Doscientos",
+     "start": 155.58,
+     "end": 155.791
+    },
+    {
+     "word": "cuarenta",
+     "start": 155.791,
+     "end": 155.866
+    },
+    {
+     "word": "dólares",
+     "start": 155.96,
+     "end": 156.66
+    },
+    {
+     "word": "al",
+     "start": 156.78,
+     "end": 156.88
+    },
+    {
+     "word": "año.",
+     "start": 156.88,
+     "end": 157.0
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 6 · NAVIDROME",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "25.2k ⭐",
+     "right2": "vs SPOTIFY FAMILIAR · $19.99/MES",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 372,
+     "triggerAudioSec": 133.3,
+     "triggerSec": 134.1,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 6,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Navidrome",
+     "triggerWord": "Navidrome.",
+     "triggerWordIndex": 374,
+     "triggerAudioSec": 135.23,
+     "triggerSec": 136.03,
+     "tLocal": 2.03
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/navidrome-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Navidrome",
+     "exitWord": "estrellas",
+     "triggerWord": "Navidrome.",
+     "triggerWordIndex": 374,
+     "triggerAudioSec": 135.23,
+     "triggerSec": 136.03,
+     "tLocal": 2.03,
+     "exitWord_": "estrellas.",
+     "exitSec": 137.5,
+     "exitTLocal": 3.5
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/navidrome-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "biblioteca",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 379,
+     "triggerAudioSec": 136.7,
+     "triggerSec": 137.867,
+     "tLocal": 3.867,
+     "exitWord_": "biblioteca",
+     "exitSec": 140.5,
+     "exitTLocal": 6.5
+    },
+    {
+     "id": "tl_product",
+     "type": "productcard",
+     "group": "producto",
+     "x": 984,
+     "y": 210,
+     "width": 824,
+     "height": 486,
+     "mainAsset": "assets/repos/navidrome-product-main.png",
+     "animation": "frame+fade+scale; producto real del README",
+     "trigger": "biblioteca",
+     "triggerWord": "biblioteca",
+     "triggerWordIndex": 384,
+     "triggerAudioSec": 139.7,
+     "triggerSec": 140.5,
+     "tLocal": 6.5
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Tu música FLAC sin recompresión",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "FLAC",
+     "exitWord": "mes",
+     "exitDelay": -0.2,
+     "triggerWord": "FLAC",
+     "triggerWordIndex": 388,
+     "triggerAudioSec": 140.77,
+     "triggerSec": 141.57,
+     "tLocal": 7.57,
+     "exitWord_": "mes.",
+     "exitSec": 153.84,
+     "exitTLocal": 19.84
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Streaming desde tu propia nube",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "nube",
+     "exitWord": "mes",
+     "exitDelay": -0.14,
+     "triggerWord": "nube,",
+     "triggerWordIndex": 393,
+     "triggerAudioSec": 142.12,
+     "triggerSec": 142.92,
+     "tLocal": 8.92,
+     "exitWord_": "mes.",
+     "exitSec": 153.9,
+     "exitTLocal": 19.9
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Compatible con casi cualquier reproductor",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "reproductor",
+     "exitWord": "mes",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "cualquier",
+     "triggerWordIndex": 413,
+     "triggerAudioSec": 150.16,
+     "triggerSec": 150.96,
+     "tLocal": 16.96,
+     "exitWord_": "mes.",
+     "exitSec": 153.96,
+     "exitTLocal": 19.96
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Sin anuncios ni catálogos que desaparecen",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 96,
+     "y": 445,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "anuncios",
+     "exitWord": "mes",
+     "exitDelay": -0.4,
+     "triggerWord": "anuncios.",
+     "triggerWordIndex": 398,
+     "triggerAudioSec": 144.08,
+     "triggerSec": 144.88,
+     "tLocal": 10.88,
+     "exitWord_": "mes.",
+     "exitSec": 153.64,
+     "exitTLocal": 19.64
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · BIBLIOTECA FLAC",
+      "2 · NAVIDROME",
+      "3 · CUALQUIER ALTAVOZ"
+     ],
+     "trigger": "mes",
+     "triggerWord": "dólares",
+     "triggerWordIndex": 421,
+     "triggerAudioSec": 153.24,
+     "triggerSec": 154.04,
+     "tLocal": 20.04
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "$240 USD/AÑO",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "Doscientos",
+     "triggerWord": "Doscientos",
+     "triggerWordIndex": 424,
+     "triggerAudioSec": 154.58,
+     "triggerSec": 155.38,
+     "tLocal": 21.38
+    },
+    {
+     "id": "tool_navidrome_sosten_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 489,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "crea",
+     "triggerWordIndex": 404,
+     "triggerAudioSec": 147.26,
+     "triggerSec": 148.26,
+     "tLocal": 14.26,
+     "exitSec": 153.64,
+     "exitTLocal": 19.64
+    },
+    {
+     "id": "tool_navidrome_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 489,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "tu",
+     "triggerWordIndex": 400,
+     "triggerAudioSec": 145.427,
+     "triggerSec": 146.427,
+     "tLocal": 12.427,
+     "exitSec": 153.64,
+     "exitTLocal": 19.64
+    },
+    {
+     "id": "tool_navidrome_tgap_1",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 489,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "Spotify",
+     "triggerWordIndex": 417,
+     "triggerAudioSec": 152.0,
+     "triggerSec": 153.0,
+     "tLocal": 19.0,
+     "exitSec": 153.64,
+     "exitTLocal": 19.64
+    }
+   ]
+  },
+  {
+   "id": "tool_vault",
+   "startSec": 157.62,
+   "endSec": 181.38,
+   "durationSec": 23.76,
+   "durationInFrames": 713,
+   "type": "tool",
+   "title": "TOP 5 · Vaultwarden vs 1Password",
+   "tool": "Vaultwarden",
+   "words": [
+    {
+     "word": "Número",
+     "start": 157.92,
+     "end": 158.16
+    },
+    {
+     "word": "cinco:",
+     "start": 158.16,
+     "end": 159.76
+    },
+    {
+     "word": "Vaultwarden.",
+     "start": 160.09,
+     "end": 160.42
+    },
+    {
+     "word": "Más",
+     "start": 160.42,
+     "end": 160.52
+    },
+    {
+     "word": "de",
+     "start": 160.52,
+     "end": 160.62
+    },
+    {
+     "word": "setenta",
+     "start": 160.764,
+     "end": 160.944
+    },
+    {
+     "word": "y",
+     "start": 160.944,
+     "end": 161.088
+    },
+    {
+     "word": "dos",
+     "start": 161.088,
+     "end": 161.232
+    },
+    {
+     "word": "mil",
+     "start": 161.232,
+     "end": 161.376
+    },
+    {
+     "word": "estrellas.",
+     "start": 161.376,
+     "end": 161.7
+    },
+    {
+     "word": "Es",
+     "start": 162.56,
+     "end": 162.66
+    },
+    {
+     "word": "un",
+     "start": 162.66,
+     "end": 162.76
+    },
+    {
+     "word": "servidor",
+     "start": 162.76,
+     "end": 163.04
+    },
+    {
+     "word": "de",
+     "start": 163.04,
+     "end": 163.18
+    },
+    {
+     "word": "contraseñas",
+     "start": 163.48,
+     "end": 163.78
+    },
+    {
+     "word": "compatible",
+     "start": 163.78,
+     "end": 163.92
+    },
+    {
+     "word": "con",
+     "start": 163.92,
+     "end": 164.3
+    },
+    {
+     "word": "Bitwarden,",
+     "start": 164.3,
+     "end": 164.78
+    },
+    {
+     "word": "escrito",
+     "start": 165.36,
+     "end": 165.46
+    },
+    {
+     "word": "en",
+     "start": 165.46,
+     "end": 165.7
+    },
+    {
+     "word": "Rust,",
+     "start": 165.7,
+     "end": 165.92
+    },
+    {
+     "word": "tan",
+     "start": 166.44,
+     "end": 166.5
+    },
+    {
+     "word": "liviano",
+     "start": 166.5,
+     "end": 166.78
+    },
+    {
+     "word": "que",
+     "start": 166.78,
+     "end": 166.94
+    },
+    {
+     "word": "corre",
+     "start": 167.02,
+     "end": 167.14
+    },
+    {
+     "word": "en",
+     "start": 167.14,
+     "end": 167.3
+    },
+    {
+     "word": "una",
+     "start": 167.3,
+     "end": 167.42
+    },
+    {
+     "word": "Raspberry",
+     "start": 167.42,
+     "end": 167.72
+    },
+    {
+     "word": "Pi.",
+     "start": 167.72,
+     "end": 167.82
+    },
+    {
+     "word": "Usa",
+     "start": 169.06,
+     "end": 169.2
+    },
+    {
+     "word": "las",
+     "start": 169.2,
+     "end": 169.32
+    },
+    {
+     "word": "apps",
+     "start": 169.32,
+     "end": 169.48
+    },
+    {
+     "word": "oficiales",
+     "start": 169.48,
+     "end": 169.94
+    },
+    {
+     "word": "de",
+     "start": 169.94,
+     "end": 170.0
+    },
+    {
+     "word": "Bitwarden,",
+     "start": 170.0,
+     "end": 170.6
+    },
+    {
+     "word": "con",
+     "start": 170.6,
+     "end": 170.8
+    },
+    {
+     "word": "cifrado",
+     "start": 170.84,
+     "end": 171.1
+    },
+    {
+     "word": "de",
+     "start": 171.1,
+     "end": 171.28
+    },
+    {
+     "word": "extremo",
+     "start": 171.44,
+     "end": 171.58
+    },
+    {
+     "word": "a",
+     "start": 171.58,
+     "end": 171.64
+    },
+    {
+     "word": "extremo,",
+     "start": 171.64,
+     "end": 172.16
+    },
+    {
+     "word": "y",
+     "start": 172.28,
+     "end": 172.38
+    },
+    {
+     "word": "respalda",
+     "start": 172.38,
+     "end": 172.74
+    },
+    {
+     "word": "todo",
+     "start": 172.74,
+     "end": 172.9
+    },
+    {
+     "word": "en",
+     "start": 172.9,
+     "end": 173.06
+    },
+    {
+     "word": "un",
+     "start": 173.06,
+     "end": 173.1
+    },
+    {
+     "word": "solo",
+     "start": 173.12,
+     "end": 173.26
+    },
+    {
+     "word": "archivo",
+     "start": 173.26,
+     "end": 173.64
+    },
+    {
+     "word": "que",
+     "start": 173.64,
+     "end": 173.74
+    },
+    {
+     "word": "puedes",
+     "start": 173.74,
+     "end": 173.96
+    },
+    {
+     "word": "migrar",
+     "start": 173.96,
+     "end": 174.26
+    },
+    {
+     "word": "cuando",
+     "start": 174.26,
+     "end": 174.4
+    },
+    {
+     "word": "quieras.",
+     "start": 174.4,
+     "end": 174.56
+    },
+    {
+     "word": "Un",
+     "start": 175.78,
+     "end": 175.9
+    },
+    {
+     "word": "gestor",
+     "start": 175.9,
+     "end": 176.22
+    },
+    {
+     "word": "de",
+     "start": 176.22,
+     "end": 176.26
+    },
+    {
+     "word": "contraseñas",
+     "start": 176.26,
+     "end": 176.74
+    },
+    {
+     "word": "cobra",
+     "start": 176.74,
+     "end": 176.94
+    },
+    {
+     "word": "tres",
+     "start": 176.94,
+     "end": 177.24
+    },
+    {
+     "word": "dólares",
+     "start": 177.24,
+     "end": 177.44
+    },
+    {
+     "word": "al",
+     "start": 177.44,
+     "end": 177.68
+    },
+    {
+     "word": "mes...",
+     "start": 177.74,
+     "end": 177.88
+    },
+    {
+     "word": "y",
+     "start": 177.88,
+     "end": 178.42
+    },
+    {
+     "word": "aquí,",
+     "start": 178.42,
+     "end": 178.58
+    },
+    {
+     "word": "ninguna",
+     "start": 178.58,
+     "end": 178.84
+    },
+    {
+     "word": "filtración",
+     "start": 178.84,
+     "end": 179.34
+    },
+    {
+     "word": "masiva",
+     "start": 179.34,
+     "end": 179.66
+    },
+    {
+     "word": "ajena",
+     "start": 179.66,
+     "end": 179.96
+    },
+    {
+     "word": "puede",
+     "start": 179.96,
+     "end": 180.12
+    },
+    {
+     "word": "afectarte.",
+     "start": 180.12,
+     "end": 180.6
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 5 · VAULTWARDEN",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "72.1k ⭐",
+     "right2": "vs 1PASSWORD · ~$3/MES",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 429,
+     "triggerAudioSec": 156.92,
+     "triggerSec": 157.72,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 5,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Vaultwarden",
+     "triggerWord": "Vaultwarden.",
+     "triggerWordIndex": 431,
+     "triggerAudioSec": 159.09,
+     "triggerSec": 159.89,
+     "tLocal": 2.27
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/vault-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Vaultwarden",
+     "exitWord": "estrellas",
+     "triggerWord": "Vaultwarden.",
+     "triggerWordIndex": 431,
+     "triggerAudioSec": 159.09,
+     "triggerSec": 159.89,
+     "tLocal": 2.27,
+     "exitWord_": "estrellas.",
+     "exitSec": 161.176,
+     "exitTLocal": 3.556
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/vault-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "escrito",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 438,
+     "triggerAudioSec": 160.376,
+     "triggerSec": 161.543,
+     "tLocal": 3.923,
+     "exitWord_": "escrito",
+     "exitSec": 165.16,
+     "exitTLocal": 7.54
+    },
+    {
+     "id": "tl_repo_mini",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 984,
+     "y": 210,
+     "width": 790,
+     "height": 230,
+     "asset": "assets/repos/vault-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Bitwarden",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "respalda",
+     "exitDelay": 0.0,
+     "triggerWord": "Bitwarden,",
+     "triggerWordIndex": 446,
+     "triggerAudioSec": 163.3,
+     "triggerSec": 164.467,
+     "tLocal": 6.847,
+     "exitWord_": "respalda",
+     "exitSec": 172.18,
+     "exitTLocal": 14.56
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Servidor Bitwarden escrito en Rust",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "tan",
+     "exitWord": "respalda",
+     "exitDelay": -0.2,
+     "triggerWord": "tan",
+     "triggerWordIndex": 450,
+     "triggerAudioSec": 165.44,
+     "triggerSec": 166.24,
+     "tLocal": 8.62,
+     "exitWord_": "respalda",
+     "exitSec": 171.98,
+     "exitTLocal": 14.36
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Corre hasta en una Raspberry Pi",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "liviano",
+     "exitWord": "respalda",
+     "exitDelay": -0.14,
+     "triggerWord": "liviano",
+     "triggerWordIndex": 451,
+     "triggerAudioSec": 165.5,
+     "triggerSec": 166.3,
+     "tLocal": 8.68,
+     "exitWord_": "respalda",
+     "exitSec": 172.04,
+     "exitTLocal": 14.42
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Apps oficiales Bitwarden, cifrado E2E",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "apps",
+     "exitWord": "respalda",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "apps",
+     "triggerWordIndex": 460,
+     "triggerAudioSec": 168.32,
+     "triggerSec": 169.12,
+     "tLocal": 11.5,
+     "exitWord_": "respalda",
+     "exitSec": 172.1,
+     "exitTLocal": 14.48
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Ninguna filtración masiva te afecta",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 1010,
+     "y": 500,
+     "width": 776,
+     "height": 54,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "filtración",
+     "triggerWord": "al",
+     "triggerWordIndex": 489,
+     "triggerAudioSec": 176.44,
+     "triggerSec": 177.24,
+     "tLocal": 19.62
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · CONTRASEÑAS CIFRADAS",
+      "2 · TU MINI-SERVIDOR",
+      "3 · TODOS TUS DISPOSITIVOS"
+     ],
+     "trigger": "respalda",
+     "triggerWord": "respalda",
+     "triggerWordIndex": 471,
+     "triggerAudioSec": 171.38,
+     "triggerSec": 172.18,
+     "tLocal": 14.56
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "$36 USD/AÑO + CERO FILTRACIONES",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "tres",
+     "triggerWord": "tres",
+     "triggerWordIndex": 487,
+     "triggerAudioSec": 175.94,
+     "triggerSec": 176.74,
+     "tLocal": 19.12
+    },
+    {
+     "id": "tool_vault_sosten_0",
+     "type": "separator",
+     "group": "diagrama",
+     "color": "#FFD54A",
+     "x": 184,
+     "y": 710,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "archivo",
+     "triggerWordIndex": 476,
+     "triggerAudioSec": 172.26,
+     "triggerSec": 173.26,
+     "tLocal": 15.64
+    },
+    {
+     "id": "tool_vault_sosten_1",
+     "type": "separator",
+     "group": "diagrama",
+     "color": "#FFD54A",
+     "x": 184,
+     "y": 710,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "quieras.",
+     "triggerWordIndex": 481,
+     "triggerAudioSec": 173.4,
+     "triggerSec": 174.4,
+     "tLocal": 16.78
+    },
+    {
+     "id": "tool_vault_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 414,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "con",
+     "triggerWordIndex": 464,
+     "triggerAudioSec": 169.6,
+     "triggerSec": 170.6,
+     "tLocal": 12.98,
+     "exitSec": 172.1,
+     "exitTLocal": 14.48
+    }
+   ]
+  },
+  {
+   "id": "tool_paperless",
+   "startSec": 181.38,
+   "endSec": 206.42,
+   "durationSec": 25.04,
+   "durationInFrames": 751,
+   "type": "tool",
+   "title": "TOP 4 · Paperless-ngx vs Evernote",
+   "tool": "Paperless-ngx",
+   "words": [
+    {
+     "word": "Número",
+     "start": 181.68,
+     "end": 181.84
+    },
+    {
+     "word": "cuatro:",
+     "start": 181.84,
+     "end": 182.02
+    },
+    {
+     "word": "Paperless.",
+     "start": 182.44,
+     "end": 182.89
+    },
+    {
+     "word": "Casi",
+     "start": 184.12,
+     "end": 184.22
+    },
+    {
+     "word": "cincuenta",
+     "start": 184.22,
+     "end": 184.82
+    },
+    {
+     "word": "mil",
+     "start": 184.82,
+     "end": 184.87
+    },
+    {
+     "word": "estrellas.",
+     "start": 185.02,
+     "end": 185.34
+    },
+    {
+     "word": "Tus",
+     "start": 186.3,
+     "end": 186.4
+    },
+    {
+     "word": "facturas,",
+     "start": 186.4,
+     "end": 186.82
+    },
+    {
+     "word": "contratos",
+     "start": 187.2,
+     "end": 187.56
+    },
+    {
+     "word": "y",
+     "start": 187.56,
+     "end": 187.72
+    },
+    {
+     "word": "documentos",
+     "start": 187.72,
+     "end": 188.16
+    },
+    {
+     "word": "escaneados",
+     "start": 188.16,
+     "end": 188.58
+    },
+    {
+     "word": "con",
+     "start": 188.58,
+     "end": 188.8
+    },
+    {
+     "word": "reconocimiento",
+     "start": 188.8,
+     "end": 189.3
+    },
+    {
+     "word": "óptico:",
+     "start": 189.3,
+     "end": 189.52
+    },
+    {
+     "word": "todo",
+     "start": 190.42,
+     "end": 190.56
+    },
+    {
+     "word": "queda",
+     "start": 190.56,
+     "end": 190.78
+    },
+    {
+     "word": "buscable,",
+     "start": 190.78,
+     "end": 191.26
+    },
+    {
+     "word": "etiquetado",
+     "start": 191.58,
+     "end": 192.0
+    },
+    {
+     "word": "y",
+     "start": 192.0,
+     "end": 192.18
+    },
+    {
+     "word": "archivado",
+     "start": 192.18,
+     "end": 192.56
+    },
+    {
+     "word": "en",
+     "start": 192.56,
+     "end": 192.64
+    },
+    {
+     "word": "tu",
+     "start": 192.64,
+     "end": 192.72
+    },
+    {
+     "word": "servidor.",
+     "start": 192.72,
+     "end": 192.98
+    },
+    {
+     "word": "Sus",
+     "start": 193.98,
+     "end": 194.08
+    },
+    {
+     "word": "correspondientes",
+     "start": 194.08,
+     "end": 194.74
+    },
+    {
+     "word": "automáticos",
+     "start": 194.74,
+     "end": 195.38
+    },
+    {
+     "word": "mandan",
+     "start": 195.38,
+     "end": 195.68
+    },
+    {
+     "word": "la",
+     "start": 195.68,
+     "end": 195.8
+    },
+    {
+     "word": "factura",
+     "start": 195.8,
+     "end": 196.1
+    },
+    {
+     "word": "del",
+     "start": 196.1,
+     "end": 196.3
+    },
+    {
+     "word": "teléfono",
+     "start": 196.36,
+     "end": 196.64
+    },
+    {
+     "word": "siempre",
+     "start": 196.64,
+     "end": 197.0
+    },
+    {
+     "word": "a",
+     "start": 197.0,
+     "end": 197.18
+    },
+    {
+     "word": "la",
+     "start": 197.18,
+     "end": 197.24
+    },
+    {
+     "word": "misma",
+     "start": 197.24,
+     "end": 197.4
+    },
+    {
+     "word": "carpeta.",
+     "start": 197.4,
+     "end": 197.8
+    },
+    {
+     "word": "Evernote",
+     "start": 198.7,
+     "end": 198.96
+    },
+    {
+     "word": "cobra",
+     "start": 198.96,
+     "end": 199.2
+    },
+    {
+     "word": "desde",
+     "start": 199.2,
+     "end": 199.4
+    },
+    {
+     "word": "diez",
+     "start": 199.4,
+     "end": 199.66
+    },
+    {
+     "word": "dólares",
+     "start": 199.66,
+     "end": 199.9
+    },
+    {
+     "word": "al",
+     "start": 199.9,
+     "end": 200.16
+    },
+    {
+     "word": "mes",
+     "start": 200.16,
+     "end": 200.26
+    },
+    {
+     "word": "por",
+     "start": 200.26,
+     "end": 200.44
+    },
+    {
+     "word": "lo",
+     "start": 200.44,
+     "end": 200.56
+    },
+    {
+     "word": "mismo.",
+     "start": 200.56,
+     "end": 200.78
+    },
+    {
+     "word": "Son",
+     "start": 201.46,
+     "end": 201.56
+    },
+    {
+     "word": "ciento",
+     "start": 201.56,
+     "end": 201.82
+    },
+    {
+     "word": "veinte",
+     "start": 201.82,
+     "end": 201.95
+    },
+    {
+     "word": "dólares",
+     "start": 202.08,
+     "end": 202.4
+    },
+    {
+     "word": "al",
+     "start": 202.4,
+     "end": 202.66
+    },
+    {
+     "word": "año",
+     "start": 202.66,
+     "end": 202.84
+    },
+    {
+     "word": "que",
+     "start": 202.84,
+     "end": 202.98
+    },
+    {
+     "word": "te",
+     "start": 202.98,
+     "end": 203.08
+    },
+    {
+     "word": "ahorras,",
+     "start": 203.08,
+     "end": 203.38
+    },
+    {
+     "word": "y",
+     "start": 203.82,
+     "end": 203.92
+    },
+    {
+     "word": "tus",
+     "start": 203.92,
+     "end": 204.02
+    },
+    {
+     "word": "documentos",
+     "start": 204.02,
+     "end": 204.48
+    },
+    {
+     "word": "no",
+     "start": 204.48,
+     "end": 204.7
+    },
+    {
+     "word": "entrenan",
+     "start": 204.9,
+     "end": 205.1
+    },
+    {
+     "word": "la",
+     "start": 205.1,
+     "end": 205.2
+    },
+    {
+     "word": "nube",
+     "start": 205.2,
+     "end": 205.34
+    },
+    {
+     "word": "de",
+     "start": 205.34,
+     "end": 205.48
+    },
+    {
+     "word": "nadie.",
+     "start": 205.48,
+     "end": 205.66
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 4 · PAPERLESS-NGX",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "48.9k ⭐",
+     "right2": "vs EVERNOTE · desde ~$10/MES",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 499,
+     "triggerAudioSec": 180.68,
+     "triggerSec": 181.48,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 4,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Paperless",
+     "triggerWord": "Paperless.",
+     "triggerWordIndex": 501,
+     "triggerAudioSec": 181.44,
+     "triggerSec": 182.24,
+     "tLocal": 0.86
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/paperless-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Paperless",
+     "exitWord": "estrellas",
+     "triggerWord": "Paperless.",
+     "triggerWordIndex": 501,
+     "triggerAudioSec": 181.44,
+     "triggerSec": 182.24,
+     "tLocal": 0.86,
+     "exitWord_": "estrellas.",
+     "exitSec": 184.82,
+     "exitTLocal": 3.44
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/paperless-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "escaneados",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 505,
+     "triggerAudioSec": 184.02,
+     "triggerSec": 185.187,
+     "tLocal": 3.807,
+     "exitWord_": "escaneados",
+     "exitSec": 187.96,
+     "exitTLocal": 6.58
+    },
+    {
+     "id": "tl_product",
+     "type": "productcard",
+     "group": "producto",
+     "x": 984,
+     "y": 210,
+     "width": 824,
+     "height": 486,
+     "mainAsset": "assets/repos/paperless-product-main.png",
+     "animation": "frame+fade+scale; producto real del README",
+     "trigger": "facturas",
+     "exitWord": "carpeta",
+     "exitDelay": -0.3,
+     "triggerWord": "facturas,",
+     "triggerWordIndex": 507,
+     "triggerAudioSec": 185.4,
+     "triggerSec": 186.2,
+     "tLocal": 4.82,
+     "exitWord_": "carpeta.",
+     "exitSec": 196.9,
+     "exitTLocal": 15.52
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Escanea, indexa y archiva documentos",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "reconocimiento",
+     "exitWord": "carpeta",
+     "exitDelay": -0.2,
+     "triggerWord": "reconocimiento",
+     "triggerWordIndex": 513,
+     "triggerAudioSec": 187.8,
+     "triggerSec": 188.6,
+     "tLocal": 7.22,
+     "exitWord_": "carpeta.",
+     "exitSec": 197.0,
+     "exitTLocal": 15.62
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "OCR: todo queda buscable",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "buscable",
+     "exitWord": "carpeta",
+     "exitDelay": -0.14,
+     "triggerWord": "buscable,",
+     "triggerWordIndex": 517,
+     "triggerAudioSec": 189.78,
+     "triggerSec": 190.58,
+     "tLocal": 9.2,
+     "exitWord_": "carpeta.",
+     "exitSec": 197.06,
+     "exitTLocal": 15.68
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Etiquetas y correspondientes automáticos",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "correspondientes",
+     "exitWord": "carpeta",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "correspondientes",
+     "triggerWordIndex": 525,
+     "triggerAudioSec": 193.08,
+     "triggerSec": 193.88,
+     "tLocal": 12.5,
+     "exitWord_": "carpeta.",
+     "exitSec": 197.12,
+     "exitTLocal": 15.74
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Tus documentos no entrenan la nube",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 1010,
+     "y": 500,
+     "width": 776,
+     "height": 54,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "entrenan",
+     "triggerWord": "año",
+     "triggerWordIndex": 552,
+     "triggerAudioSec": 201.66,
+     "triggerSec": 202.46,
+     "tLocal": 21.08
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · ESCANEAS",
+      "2 · OCR LOCAL",
+      "3 · ARCHIVO BUSCABLE"
+     ],
+     "trigger": "carpeta",
+     "triggerWord": "carpeta.",
+     "triggerWordIndex": 536,
+     "triggerAudioSec": 196.4,
+     "triggerSec": 197.2,
+     "tLocal": 15.82
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "$120 USD/AÑO",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "veinte",
+     "triggerWord": "veinte",
+     "triggerWordIndex": 549,
+     "triggerAudioSec": 200.82,
+     "triggerSec": 201.62,
+     "tLocal": 20.24
+    },
+    {
+     "id": "tool_paperless_sosten_0",
+     "type": "separator",
+     "group": "diagrama",
+     "color": "#FFD54A",
+     "x": 184,
+     "y": 710,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "Evernote",
+     "triggerWordIndex": 537,
+     "triggerAudioSec": 197.7,
+     "triggerSec": 198.7,
+     "tLocal": 17.32
+    },
+    {
+     "id": "tool_paperless_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 339,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "archivado",
+     "triggerWordIndex": 520,
+     "triggerAudioSec": 191.18,
+     "triggerSec": 192.18,
+     "tLocal": 10.8,
+     "exitSec": 197.06,
+     "exitTLocal": 15.68
+    },
+    {
+     "id": "tool_paperless_tgap_1",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 414,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "mandan",
+     "triggerWordIndex": 527,
+     "triggerAudioSec": 194.38,
+     "triggerSec": 195.38,
+     "tLocal": 14.0,
+     "exitSec": 197.12,
+     "exitTLocal": 15.74
+    }
+   ]
+  },
+  {
+   "id": "tool_hass",
+   "startSec": 206.42,
+   "endSec": 233.92,
+   "durationSec": 27.5,
+   "durationInFrames": 825,
+   "type": "tool",
+   "title": "TOP 3 · Home Assistant vs ecosistemas cerrados",
+   "tool": "Home Assistant",
+   "words": [
+    {
+     "word": "Número",
+     "start": 206.72,
+     "end": 206.9
+    },
+    {
+     "word": "tres:",
+     "start": 206.9,
+     "end": 207.12
+    },
+    {
+     "word": "Home",
+     "start": 207.78,
+     "end": 207.92
+    },
+    {
+     "word": "Assistant.",
+     "start": 207.92,
+     "end": 208.22
+    },
+    {
+     "word": "Más",
+     "start": 209.02,
+     "end": 209.18
+    },
+    {
+     "word": "de",
+     "start": 209.18,
+     "end": 209.26
+    },
+    {
+     "word": "noventa",
+     "start": 209.26,
+     "end": 209.722
+    },
+    {
+     "word": "mil",
+     "start": 209.722,
+     "end": 209.781
+    },
+    {
+     "word": "estrellas.",
+     "start": 209.92,
+     "end": 210.22
+    },
+    {
+     "word": "El",
+     "start": 211.16,
+     "end": 211.3
+    },
+    {
+     "word": "estándar",
+     "start": 211.3,
+     "end": 211.74
+    },
+    {
+     "word": "mundial",
+     "start": 211.74,
+     "end": 212.0
+    },
+    {
+     "word": "de",
+     "start": 212.0,
+     "end": 212.18
+    },
+    {
+     "word": "automatización",
+     "start": 212.18,
+     "end": 212.82
+    },
+    {
+     "word": "del",
+     "start": 212.82,
+     "end": 213.0
+    },
+    {
+     "word": "hogar.",
+     "start": 213.0,
+     "end": 213.24
+    },
+    {
+     "word": "Tres",
+     "start": 214.14,
+     "end": 214.231
+    },
+    {
+     "word": "mil",
+     "start": 214.231,
+     "end": 214.261
+    },
+    {
+     "word": "integraciones",
+     "start": 214.3,
+     "end": 214.84
+    },
+    {
+     "word": "conectan",
+     "start": 214.84,
+     "end": 215.3
+    },
+    {
+     "word": "luces,",
+     "start": 215.3,
+     "end": 215.6
+    },
+    {
+     "word": "cámaras,",
+     "start": 215.98,
+     "end": 216.46
+    },
+    {
+     "word": "sensores",
+     "start": 216.72,
+     "end": 217.08
+    },
+    {
+     "word": "y",
+     "start": 217.08,
+     "end": 217.26
+    },
+    {
+     "word": "asistentes",
+     "start": 217.26,
+     "end": 217.7
+    },
+    {
+     "word": "sin",
+     "start": 217.7,
+     "end": 218.16
+    },
+    {
+     "word": "depender",
+     "start": 218.16,
+     "end": 218.56
+    },
+    {
+     "word": "de",
+     "start": 218.56,
+     "end": 218.76
+    },
+    {
+     "word": "la",
+     "start": 218.76,
+     "end": 218.88
+    },
+    {
+     "word": "nube",
+     "start": 218.88,
+     "end": 219.04
+    },
+    {
+     "word": "del",
+     "start": 219.04,
+     "end": 219.18
+    },
+    {
+     "word": "fabricante.",
+     "start": 219.18,
+     "end": 219.42
+    },
+    {
+     "word": "Escenas,",
+     "start": 220.6,
+     "end": 220.88
+    },
+    {
+     "word": "rutinas",
+     "start": 221.34,
+     "end": 221.7
+    },
+    {
+     "word": "y",
+     "start": 221.7,
+     "end": 221.86
+    },
+    {
+     "word": "automatizaciones...",
+     "start": 221.86,
+     "end": 222.5
+    },
+    {
+     "word": "y",
+     "start": 223.16,
+     "end": 223.2
+    },
+    {
+     "word": "lo",
+     "start": 223.2,
+     "end": 223.26
+    },
+    {
+     "word": "importante:",
+     "start": 223.26,
+     "end": 223.41
+    },
+    {
+     "word": "funciona",
+     "start": 224.12,
+     "end": 224.36
+    },
+    {
+     "word": "sin",
+     "start": 224.36,
+     "end": 224.74
+    },
+    {
+     "word": "internet,",
+     "start": 224.74,
+     "end": 225.24
+    },
+    {
+     "word": "en",
+     "start": 225.64,
+     "end": 225.78
+    },
+    {
+     "word": "tu",
+     "start": 225.78,
+     "end": 225.92
+    },
+    {
+     "word": "casa.",
+     "start": 225.92,
+     "end": 226.12
+    },
+    {
+     "word": "Los",
+     "start": 226.72,
+     "end": 226.82
+    },
+    {
+     "word": "ecosistemas",
+     "start": 226.82,
+     "end": 227.38
+    },
+    {
+     "word": "cerrados",
+     "start": 227.38,
+     "end": 227.78
+    },
+    {
+     "word": "son",
+     "start": 227.78,
+     "end": 228.0
+    },
+    {
+     "word": "gratis,",
+     "start": 228.0,
+     "end": 228.24
+    },
+    {
+     "word": "pero",
+     "start": 228.84,
+     "end": 228.96
+    },
+    {
+     "word": "tu",
+     "start": 228.96,
+     "end": 229.12
+    },
+    {
+     "word": "casa",
+     "start": 229.18,
+     "end": 229.38
+    },
+    {
+     "word": "les",
+     "start": 229.38,
+     "end": 229.6
+    },
+    {
+     "word": "reporta",
+     "start": 229.6,
+     "end": 230.22
+    },
+    {
+     "word": "todo.",
+     "start": 230.22,
+     "end": 230.6
+    },
+    {
+     "word": "Aquí",
+     "start": 231.3,
+     "end": 231.5
+    },
+    {
+     "word": "el",
+     "start": 231.5,
+     "end": 231.72
+    },
+    {
+     "word": "ahorro",
+     "start": 231.72,
+     "end": 231.94
+    },
+    {
+     "word": "no",
+     "start": 231.94,
+     "end": 232.12
+    },
+    {
+     "word": "es",
+     "start": 232.373,
+     "end": 232.627
+    },
+    {
+     "word": "plata:",
+     "start": 232.627,
+     "end": 232.88
+    },
+    {
+     "word": "es",
+     "start": 232.88,
+     "end": 233.02
+    },
+    {
+     "word": "control.",
+     "start": 233.02,
+     "end": 233.28
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 3 · HOME ASSISTANT",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "92.7k ⭐",
+     "right2": "vs ECOSISTEMAS CERRADOS",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 565,
+     "triggerAudioSec": 205.72,
+     "triggerSec": 206.52,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 3,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Assistant",
+     "triggerWord": "Assistant.",
+     "triggerWordIndex": 568,
+     "triggerAudioSec": 206.92,
+     "triggerSec": 207.72,
+     "tLocal": 1.3
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/hass-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Assistant",
+     "exitWord": "estrellas",
+     "triggerWord": "Assistant.",
+     "triggerWordIndex": 568,
+     "triggerAudioSec": 206.92,
+     "triggerSec": 207.72,
+     "tLocal": 1.3,
+     "exitWord_": "estrellas.",
+     "exitSec": 209.72,
+     "exitTLocal": 3.3
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/hass-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "luces",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 573,
+     "triggerAudioSec": 208.92,
+     "triggerSec": 210.087,
+     "tLocal": 3.667,
+     "exitWord_": "luces,",
+     "exitSec": 215.1,
+     "exitTLocal": 8.68
+    },
+    {
+     "id": "tl_product",
+     "type": "productcard",
+     "group": "producto",
+     "x": 984,
+     "y": 210,
+     "width": 824,
+     "height": 486,
+     "mainAsset": "assets/repos/hass-product-main.png",
+     "animation": "frame+fade+scale; producto real del README",
+     "trigger": "luces",
+     "exitWord": "gratis",
+     "exitDelay": -0.3,
+     "triggerWord": "luces,",
+     "triggerWordIndex": 585,
+     "triggerAudioSec": 214.3,
+     "triggerSec": 215.1,
+     "tLocal": 8.68,
+     "exitWord_": "gratis,",
+     "exitSec": 227.5,
+     "exitTLocal": 21.08
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "3,000+ integraciones de todo fabricante",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "cámaras",
+     "exitWord": "gratis",
+     "exitDelay": -0.2,
+     "triggerWord": "cámaras,",
+     "triggerWordIndex": 586,
+     "triggerAudioSec": 214.98,
+     "triggerSec": 215.78,
+     "tLocal": 9.36,
+     "exitWord_": "gratis,",
+     "exitSec": 227.6,
+     "exitTLocal": 21.18
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Escenas, rutinas y automatizaciones",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "Escenas",
+     "exitWord": "gratis",
+     "exitDelay": -0.14,
+     "triggerWord": "Escenas,",
+     "triggerWordIndex": 597,
+     "triggerAudioSec": 219.6,
+     "triggerSec": 220.4,
+     "tLocal": 13.98,
+     "exitWord_": "gratis,",
+     "exitSec": 227.66,
+     "exitTLocal": 21.24
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Funciona SIN internet, en tu casa",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "internet",
+     "exitWord": "gratis",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "internet,",
+     "triggerWordIndex": 606,
+     "triggerAudioSec": 223.74,
+     "triggerSec": 224.54,
+     "tLocal": 18.12,
+     "exitWord_": "gratis,",
+     "exitSec": 227.72,
+     "exitTLocal": 21.3
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Tu casa no le reporta a nadie",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 1010,
+     "y": 500,
+     "width": 776,
+     "height": 54,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "reporta",
+     "triggerWord": "reporta",
+     "triggerWordIndex": 619,
+     "triggerAudioSec": 228.6,
+     "triggerSec": 229.4,
+     "tLocal": 22.98
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · TUS DISPOSITIVOS",
+      "2 · AUTOMATIZACIÓN LOCAL",
+      "3 · PRIVACIDAD REAL"
+     ],
+     "trigger": "gratis",
+     "triggerWord": "gratis,",
+     "triggerWordIndex": 614,
+     "triggerAudioSec": 227.0,
+     "triggerSec": 227.8,
+     "tLocal": 21.38
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "NO ES PLATA, ES CONTROL",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "control",
+     "triggerWord": "el",
+     "triggerWordIndex": 622,
+     "triggerAudioSec": 230.5,
+     "triggerSec": 231.3,
+     "tLocal": 24.88
+    },
+    {
+     "id": "tool_hass_sosten_0",
+     "type": "separator",
+     "group": "stars",
+     "color": "#FFD54A",
+     "x": 170,
+     "y": 684,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "El",
+     "triggerWordIndex": 574,
+     "triggerAudioSec": 210.16,
+     "triggerSec": 211.16,
+     "tLocal": 4.74,
+     "exitSec": 215.1,
+     "exitTLocal": 8.68
+    },
+    {
+     "id": "tool_hass_sosten_1",
+     "type": "separator",
+     "group": "stars",
+     "color": "#FFD54A",
+     "x": 170,
+     "y": 684,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "automatización",
+     "triggerWordIndex": 578,
+     "triggerAudioSec": 211.18,
+     "triggerSec": 212.18,
+     "tLocal": 5.76,
+     "exitSec": 215.1,
+     "exitTLocal": 8.68
+    },
+    {
+     "id": "tool_hass_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 264,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "sin",
+     "triggerWordIndex": 590,
+     "triggerAudioSec": 216.7,
+     "triggerSec": 217.7,
+     "tLocal": 11.28,
+     "exitSec": 227.6,
+     "exitTLocal": 21.18
+    },
+    {
+     "id": "tool_hass_tgap_1",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 339,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "automatizaciones...",
+     "triggerWordIndex": 600,
+     "triggerAudioSec": 220.86,
+     "triggerSec": 221.86,
+     "tLocal": 15.44,
+     "exitSec": 227.66,
+     "exitTLocal": 21.24
+    },
+    {
+     "id": "tool_hass_tgap_2",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 414,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "Los",
+     "triggerWordIndex": 610,
+     "triggerAudioSec": 225.72,
+     "triggerSec": 226.72,
+     "tLocal": 20.3,
+     "exitSec": 227.72,
+     "exitTLocal": 21.3
+    }
+   ]
+  },
+  {
+   "id": "tool_jellyfin",
+   "startSec": 233.92,
+   "endSec": 260.74,
+   "durationSec": 26.82,
+   "durationInFrames": 805,
+   "type": "tool",
+   "title": "TOP 2 · Jellyfin vs Netflix",
+   "tool": "Jellyfin",
+   "words": [
+    {
+     "word": "Número",
+     "start": 234.22,
+     "end": 234.44
+    },
+    {
+     "word": "dos:",
+     "start": 234.44,
+     "end": 234.6
+    },
+    {
+     "word": "Jellyfin.",
+     "start": 234.81,
+     "end": 235.02
+    },
+    {
+     "word": "Sesenta",
+     "start": 235.02,
+     "end": 236.21
+    },
+    {
+     "word": "mil",
+     "start": 236.21,
+     "end": 236.363
+    },
+    {
+     "word": "estrellas.",
+     "start": 236.72,
+     "end": 237.08
+    },
+    {
+     "word": "Tu",
+     "start": 237.74,
+     "end": 237.84
+    },
+    {
+     "word": "Netflix",
+     "start": 237.84,
+     "end": 238.26
+    },
+    {
+     "word": "privado:",
+     "start": 238.26,
+     "end": 238.76
+    },
+    {
+     "word": "tu",
+     "start": 239.38,
+     "end": 239.42
+    },
+    {
+     "word": "colección",
+     "start": 239.42,
+     "end": 239.82
+    },
+    {
+     "word": "de",
+     "start": 239.82,
+     "end": 239.9
+    },
+    {
+     "word": "películas",
+     "start": 239.9,
+     "end": 240.52
+    },
+    {
+     "word": "y",
+     "start": 240.52,
+     "end": 240.64
+    },
+    {
+     "word": "series",
+     "start": 240.64,
+     "end": 240.94
+    },
+    {
+     "word": "transmitiéndose",
+     "start": 240.94,
+     "end": 241.69
+    },
+    {
+     "word": "a",
+     "start": 241.76,
+     "end": 241.94
+    },
+    {
+     "word": "cualquier",
+     "start": 241.94,
+     "end": 242.12
+    },
+    {
+     "word": "pantalla,",
+     "start": 242.12,
+     "end": 242.58
+    },
+    {
+     "word": "sin",
+     "start": 242.58,
+     "end": 243.32
+    },
+    {
+     "word": "telemetría",
+     "start": 243.32,
+     "end": 243.96
+    },
+    {
+     "word": "y",
+     "start": 243.96,
+     "end": 244.28
+    },
+    {
+     "word": "sin",
+     "start": 244.28,
+     "end": 244.58
+    },
+    {
+     "word": "licencias.",
+     "start": 244.58,
+     "end": 245.02
+    },
+    {
+     "word": "Organiza",
+     "start": 245.8,
+     "end": 246.12
+    },
+    {
+     "word": "todo",
+     "start": 246.12,
+     "end": 246.34
+    },
+    {
+     "word": "con",
+     "start": 246.607,
+     "end": 246.873
+    },
+    {
+     "word": "portadas",
+     "start": 246.873,
+     "end": 247.14
+    },
+    {
+     "word": "y",
+     "start": 247.14,
+     "end": 247.28
+    },
+    {
+     "word": "metadatos",
+     "start": 247.48,
+     "end": 247.8
+    },
+    {
+     "word": "automáticamente,",
+     "start": 247.8,
+     "end": 248.6
+    },
+    {
+     "word": "y",
+     "start": 248.74,
+     "end": 249.38
+    },
+    {
+     "word": "transcodifica",
+     "start": 249.44,
+     "end": 250.02
+    },
+    {
+     "word": "usando",
+     "start": 250.02,
+     "end": 250.38
+    },
+    {
+     "word": "tu",
+     "start": 250.38,
+     "end": 250.66
+    },
+    {
+     "word": "propia",
+     "start": 250.66,
+     "end": 250.98
+    },
+    {
+     "word": "tarjeta",
+     "start": 250.98,
+     "end": 251.46
+    },
+    {
+     "word": "gráfica.",
+     "start": 251.46,
+     "end": 251.58
+    },
+    {
+     "word": "Netflix",
+     "start": 252.54,
+     "end": 252.86
+    },
+    {
+     "word": "Estándar",
+     "start": 253.05,
+     "end": 253.24
+    },
+    {
+     "word": "subió",
+     "start": 253.24,
+     "end": 253.64
+    },
+    {
+     "word": "a",
+     "start": 253.64,
+     "end": 253.74
+    },
+    {
+     "word": "veinte",
+     "start": 253.74,
+     "end": 253.96
+    },
+    {
+     "word": "dólares",
+     "start": 253.96,
+     "end": 254.28
+    },
+    {
+     "word": "al",
+     "start": 254.28,
+     "end": 254.48
+    },
+    {
+     "word": "mes.",
+     "start": 254.48,
+     "end": 254.64
+    },
+    {
+     "word": "Son",
+     "start": 255.18,
+     "end": 255.28
+    },
+    {
+     "word": "doscientos",
+     "start": 255.28,
+     "end": 255.513
+    },
+    {
+     "word": "cuarenta",
+     "start": 255.513,
+     "end": 255.596
+    },
+    {
+     "word": "dólares",
+     "start": 255.7,
+     "end": 256.46
+    },
+    {
+     "word": "al",
+     "start": 256.46,
+     "end": 256.68
+    },
+    {
+     "word": "año,",
+     "start": 256.68,
+     "end": 256.9
+    },
+    {
+     "word": "y",
+     "start": 256.9,
+     "end": 257.52
+    },
+    {
+     "word": "tu",
+     "start": 257.54,
+     "end": 257.64
+    },
+    {
+     "word": "biblioteca",
+     "start": 257.64,
+     "end": 258.14
+    },
+    {
+     "word": "no",
+     "start": 258.14,
+     "end": 258.28
+    },
+    {
+     "word": "desaparece",
+     "start": 258.38,
+     "end": 258.8
+    },
+    {
+     "word": "cuando",
+     "start": 258.8,
+     "end": 258.98
+    },
+    {
+     "word": "un",
+     "start": 258.98,
+     "end": 259.18
+    },
+    {
+     "word": "catálogo",
+     "start": 259.18,
+     "end": 259.52
+    },
+    {
+     "word": "cambia",
+     "start": 259.52,
+     "end": 259.9
+    },
+    {
+     "word": "de",
+     "start": 259.9,
+     "end": 260.0
+    },
+    {
+     "word": "región.",
+     "start": 260.0,
+     "end": 260.26
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 2 · JELLYFIN",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "60.0k ⭐",
+     "right2": "vs NETFLIX ESTÁNDAR · $19.99/MES",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 629,
+     "triggerAudioSec": 233.22,
+     "triggerSec": 234.02,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 2,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Jellyfin",
+     "triggerWord": "Jellyfin.",
+     "triggerWordIndex": 631,
+     "triggerAudioSec": 233.81,
+     "triggerSec": 234.61,
+     "tLocal": 0.69
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/jellyfin-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Jellyfin",
+     "exitWord": "estrellas",
+     "triggerWord": "Jellyfin.",
+     "triggerWordIndex": 631,
+     "triggerAudioSec": 233.81,
+     "triggerSec": 234.61,
+     "tLocal": 0.69,
+     "exitWord_": "estrellas.",
+     "exitSec": 236.52,
+     "exitTLocal": 2.6
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/jellyfin-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "películas",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 634,
+     "triggerAudioSec": 235.72,
+     "triggerSec": 236.887,
+     "tLocal": 2.967,
+     "exitWord_": "películas",
+     "exitSec": 239.7,
+     "exitTLocal": 5.78
+    },
+    {
+     "id": "tl_product",
+     "type": "productcard",
+     "group": "producto",
+     "x": 984,
+     "y": 210,
+     "width": 824,
+     "height": 486,
+     "mainAsset": "assets/repos/jellyfin-product-main.png",
+     "animation": "frame+fade+scale; producto real del README",
+     "trigger": "Netflix",
+     "exitWord": "subió",
+     "exitDelay": -0.3,
+     "triggerWord": "Netflix",
+     "triggerWordIndex": 636,
+     "triggerAudioSec": 236.84,
+     "triggerSec": 237.64,
+     "tLocal": 3.72,
+     "exitWord_": "subió",
+     "exitSec": 252.74,
+     "exitTLocal": 18.82
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Tus películas y series en cualquier pantalla",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "series",
+     "exitWord": "subió",
+     "exitDelay": -0.2,
+     "triggerWord": "series",
+     "triggerWordIndex": 643,
+     "triggerAudioSec": 239.64,
+     "triggerSec": 240.44,
+     "tLocal": 6.52,
+     "exitWord_": "subió",
+     "exitSec": 252.84,
+     "exitTLocal": 18.92
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Sin telemetría, sin licencias",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "telemetría",
+     "exitWord": "subió",
+     "exitDelay": -0.14,
+     "triggerWord": "telemetría",
+     "triggerWordIndex": 649,
+     "triggerAudioSec": 242.32,
+     "triggerSec": 243.12,
+     "tLocal": 9.2,
+     "exitWord_": "subió",
+     "exitSec": 252.9,
+     "exitTLocal": 18.98
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Transcodifica con tu GPU",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "transcodifica",
+     "exitWord": "subió",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "transcodifica",
+     "triggerWordIndex": 661,
+     "triggerAudioSec": 248.44,
+     "triggerSec": 249.24,
+     "tLocal": 15.32,
+     "exitWord_": "subió",
+     "exitSec": 252.96,
+     "exitTLocal": 19.04
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Tu biblioteca no desaparece",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 1010,
+     "y": 500,
+     "width": 776,
+     "height": 54,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "desaparece",
+     "triggerWord": "y",
+     "triggerWordIndex": 681,
+     "triggerAudioSec": 255.9,
+     "triggerSec": 256.7,
+     "tLocal": 22.78
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · TU COLECCIÓN",
+      "2 · SERVIDOR JELLYFIN",
+      "3 · TODAS TUS PANTALLAS"
+     ],
+     "trigger": "subió",
+     "triggerWord": "subió",
+     "triggerWordIndex": 669,
+     "triggerAudioSec": 252.24,
+     "triggerSec": 253.04,
+     "tLocal": 19.12
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "$240 USD/AÑO",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "Doscientos",
+     "triggerWord": "doscientos",
+     "triggerWordIndex": 676,
+     "triggerAudioSec": 254.28,
+     "triggerSec": 255.08,
+     "tLocal": 21.16
+    },
+    {
+     "id": "tool_jellyfin_sosten_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 339,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "Organiza",
+     "triggerWordIndex": 653,
+     "triggerAudioSec": 244.8,
+     "triggerSec": 245.8,
+     "tLocal": 11.88,
+     "exitSec": 252.9,
+     "exitTLocal": 18.98
+    },
+    {
+     "id": "tool_jellyfin_sosten_1",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 339,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "portadas",
+     "triggerWordIndex": 656,
+     "triggerAudioSec": 245.873,
+     "triggerSec": 246.873,
+     "tLocal": 12.953,
+     "exitSec": 252.9,
+     "exitTLocal": 18.98
+    },
+    {
+     "id": "tool_jellyfin_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 414,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "tarjeta",
+     "triggerWordIndex": 665,
+     "triggerAudioSec": 249.98,
+     "triggerSec": 250.98,
+     "tLocal": 17.06,
+     "exitSec": 252.96,
+     "exitTLocal": 19.04
+    }
+   ]
+  },
+  {
+   "id": "tool_nextcloud",
+   "startSec": 260.74,
+   "endSec": 293.72,
+   "durationSec": 32.98,
+   "durationInFrames": 989,
+   "type": "tool",
+   "title": "TOP 1 · Nextcloud vs Dropbox+M365",
+   "tool": "Nextcloud",
+   "words": [
+    {
+     "word": "Número",
+     "start": 261.04,
+     "end": 261.28
+    },
+    {
+     "word": "uno:",
+     "start": 261.28,
+     "end": 262.36
+    },
+    {
+     "word": "Nextcloud.",
+     "start": 262.57,
+     "end": 262.78
+    },
+    {
+     "word": "Casi",
+     "start": 262.78,
+     "end": 262.96
+    },
+    {
+     "word": "cuarenta",
+     "start": 262.96,
+     "end": 263.484
+    },
+    {
+     "word": "mil",
+     "start": 263.484,
+     "end": 263.537
+    },
+    {
+     "word": "estrellas.",
+     "start": 263.68,
+     "end": 264.04
+    },
+    {
+     "word": "Y",
+     "start": 264.58,
+     "end": 264.68
+    },
+    {
+     "word": "es",
+     "start": 264.68,
+     "end": 264.82
+    },
+    {
+     "word": "el",
+     "start": 264.82,
+     "end": 264.92
+    },
+    {
+     "word": "que",
+     "start": 264.92,
+     "end": 265.04
+    },
+    {
+     "word": "reemplaza",
+     "start": 265.04,
+     "end": 265.5
+    },
+    {
+     "word": "varias",
+     "start": 265.5,
+     "end": 265.9
+    },
+    {
+     "word": "suscripciones",
+     "start": 265.9,
+     "end": 266.58
+    },
+    {
+     "word": "a",
+     "start": 266.58,
+     "end": 266.78
+    },
+    {
+     "word": "la",
+     "start": 266.78,
+     "end": 266.84
+    },
+    {
+     "word": "vez:",
+     "start": 266.84,
+     "end": 267.02
+    },
+    {
+     "word": "tus",
+     "start": 267.62,
+     "end": 267.72
+    },
+    {
+     "word": "archivos",
+     "start": 267.72,
+     "end": 268.18
+    },
+    {
+     "word": "como",
+     "start": 268.18,
+     "end": 268.52
+    },
+    {
+     "word": "Dropbox,",
+     "start": 268.52,
+     "end": 268.94
+    },
+    {
+     "word": "tu",
+     "start": 269.4,
+     "end": 269.5
+    },
+    {
+     "word": "calendario,",
+     "start": 269.5,
+     "end": 270.0
+    },
+    {
+     "word": "tus",
+     "start": 270.48,
+     "end": 270.56
+    },
+    {
+     "word": "contactos,",
+     "start": 270.56,
+     "end": 271.02
+    },
+    {
+     "word": "tu",
+     "start": 271.6,
+     "end": 271.7
+    },
+    {
+     "word": "suite",
+     "start": 271.7,
+     "end": 271.9
+    },
+    {
+     "word": "de",
+     "start": 271.9,
+     "end": 272.02
+    },
+    {
+     "word": "oficina",
+     "start": 272.02,
+     "end": 272.46
+    },
+    {
+     "word": "y",
+     "start": 272.46,
+     "end": 272.72
+    },
+    {
+     "word": "tus",
+     "start": 272.72,
+     "end": 272.9
+    },
+    {
+     "word": "fotos,",
+     "start": 272.9,
+     "end": 273.12
+    },
+    {
+     "word": "todo",
+     "start": 273.84,
+     "end": 273.96
+    },
+    {
+     "word": "en",
+     "start": 273.96,
+     "end": 274.24
+    },
+    {
+     "word": "un",
+     "start": 274.24,
+     "end": 274.38
+    },
+    {
+     "word": "solo",
+     "start": 274.38,
+     "end": 274.58
+    },
+    {
+     "word": "servidor,",
+     "start": 274.58,
+     "end": 275.04
+    },
+    {
+     "word": "con",
+     "start": 275.5,
+     "end": 275.62
+    },
+    {
+     "word": "apps",
+     "start": 275.62,
+     "end": 275.82
+    },
+    {
+     "word": "móviles",
+     "start": 275.92,
+     "end": 276.22
+    },
+    {
+     "word": "oficiales.",
+     "start": 276.22,
+     "end": 276.72
+    },
+    {
+     "word": "Comparte",
+     "start": 277.62,
+     "end": 277.72
+    },
+    {
+     "word": "con",
+     "start": 277.72,
+     "end": 277.9
+    },
+    {
+     "word": "enlaces,",
+     "start": 277.9,
+     "end": 278.35
+    },
+    {
+     "word": "edita",
+     "start": 278.675,
+     "end": 279.0
+    },
+    {
+     "word": "documentos",
+     "start": 279.0,
+     "end": 279.44
+    },
+    {
+     "word": "en",
+     "start": 279.44,
+     "end": 279.54
+    },
+    {
+     "word": "colaboración,",
+     "start": 279.54,
+     "end": 280.12
+    },
+    {
+     "word": "y",
+     "start": 280.12,
+     "end": 280.56
+    },
+    {
+     "word": "sincroniza",
+     "start": 280.56,
+     "end": 281.06
+    },
+    {
+     "word": "tu",
+     "start": 281.06,
+     "end": 281.22
+    },
+    {
+     "word": "vida",
+     "start": 281.22,
+     "end": 281.42
+    },
+    {
+     "word": "en",
+     "start": 281.42,
+     "end": 281.56
+    },
+    {
+     "word": "todos",
+     "start": 281.56,
+     "end": 281.88
+    },
+    {
+     "word": "tus",
+     "start": 281.88,
+     "end": 282.12
+    },
+    {
+     "word": "dispositivos.",
+     "start": 282.12,
+     "end": 282.52
+    },
+    {
+     "word": "Dropbox",
+     "start": 283.52,
+     "end": 284.0
+    },
+    {
+     "word": "más",
+     "start": 284.08,
+     "end": 284.2
+    },
+    {
+     "word": "Microsoft",
+     "start": 284.2,
+     "end": 284.6
+    },
+    {
+     "word": "trescientos",
+     "start": 284.768,
+     "end": 284.948
+    },
+    {
+     "word": "sesenta",
+     "start": 284.948,
+     "end": 285.116
+    },
+    {
+     "word": "y",
+     "start": 285.116,
+     "end": 285.284
+    },
+    {
+     "word": "cinco",
+     "start": 285.284,
+     "end": 285.452
+    },
+    {
+     "word": "son",
+     "start": 285.452,
+     "end": 286.14
+    },
+    {
+     "word": "casi",
+     "start": 286.14,
+     "end": 286.32
+    },
+    {
+     "word": "doscientos",
+     "start": 286.32,
+     "end": 286.88
+    },
+    {
+     "word": "dólares",
+     "start": 286.88,
+     "end": 287.2
+    },
+    {
+     "word": "al",
+     "start": 287.2,
+     "end": 287.46
+    },
+    {
+     "word": "año.",
+     "start": 287.46,
+     "end": 287.66
+    },
+    {
+     "word": "Nextcloud",
+     "start": 288.22,
+     "end": 288.74
+    },
+    {
+     "word": "responde",
+     "start": 288.74,
+     "end": 289.34
+    },
+    {
+     "word": "la",
+     "start": 289.34,
+     "end": 289.4
+    },
+    {
+     "word": "pregunta",
+     "start": 289.4,
+     "end": 289.68
+    },
+    {
+     "word": "importante:",
+     "start": 289.68,
+     "end": 290.14
+    },
+    {
+     "word": "¿dónde",
+     "start": 290.92,
+     "end": 291.22
+    },
+    {
+     "word": "viven",
+     "start": 291.22,
+     "end": 291.6
+    },
+    {
+     "word": "mis",
+     "start": 291.6,
+     "end": 291.74
+    },
+    {
+     "word": "cosas?",
+     "start": 291.74,
+     "end": 292.02
+    },
+    {
+     "word": "En",
+     "start": 292.7,
+     "end": 292.8
+    },
+    {
+     "word": "tu",
+     "start": 292.8,
+     "end": 292.92
+    },
+    {
+     "word": "servidor.",
+     "start": 292.92,
+     "end": 293.22
+    }
+   ],
+   "elements": [
+    {
+     "id": "tl_header",
+     "type": "header",
+     "group": "marco",
+     "text": "TOP 1 · NEXTCLOUD",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "right1": "37.7k ⭐",
+     "right2": "vs DROPBOX+M365 · ~$190/AÑO",
+     "underlineW": 700,
+     "triggerWord": "Número",
+     "triggerWordIndex": 692,
+     "triggerAudioSec": 260.04,
+     "triggerSec": 260.84,
+     "tLocal": 0.1
+    },
+    {
+     "id": "tl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 1,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "Nextcloud",
+     "triggerWord": "Nextcloud.",
+     "triggerWordIndex": 694,
+     "triggerAudioSec": 261.57,
+     "triggerSec": 262.37,
+     "tLocal": 1.63
+    },
+    {
+     "id": "tl_repo_big",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/nextcloud-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Nextcloud",
+     "exitWord": "estrellas",
+     "triggerWord": "Nextcloud.",
+     "triggerWordIndex": 694,
+     "triggerAudioSec": 261.57,
+     "triggerSec": 262.37,
+     "tLocal": 1.63,
+     "exitWord_": "estrellas.",
+     "exitSec": 263.48,
+     "exitTLocal": 2.74
+    },
+    {
+     "id": "tl_stars",
+     "type": "starevidence",
+     "group": "stars",
+     "x": 110,
+     "y": 210,
+     "width": 1700,
+     "height": 480,
+     "asset": "assets/repos/nextcloud-github-stars.png",
+     "naturalW": 640,
+     "naturalH": 200,
+     "animation": "CARD_IN+elipse-fija (fila stars al 20 %, OCR)",
+     "trigger": "estrellas",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "Dropbox",
+     "triggerWord": "estrellas.",
+     "triggerWordIndex": 698,
+     "triggerAudioSec": 262.68,
+     "triggerSec": 263.847,
+     "tLocal": 3.107,
+     "exitWord_": "Dropbox,",
+     "exitSec": 268.32,
+     "exitTLocal": 7.58
+    },
+    {
+     "id": "tl_repo_mini",
+     "type": "repocard",
+     "group": "repo",
+     "enter": "rise",
+     "x": 984,
+     "y": 210,
+     "width": 790,
+     "height": 230,
+     "asset": "assets/repos/nextcloud-github-header.png",
+     "animation": "frame+fade+scale-CARD_IN",
+     "trigger": "Dropbox",
+     "triggerDelay": 0.36666666666666664,
+     "exitWord": "dispositivos",
+     "exitDelay": 0.0,
+     "triggerWord": "Dropbox,",
+     "triggerWordIndex": 712,
+     "triggerAudioSec": 267.52,
+     "triggerSec": 268.687,
+     "tLocal": 7.947,
+     "exitWord_": "dispositivos.",
+     "exitSec": 281.92,
+     "exitTLocal": 21.18
+    },
+    {
+     "id": "tl_b1",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Archivos, calendario y contactos",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 220,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "calendario",
+     "exitWord": "dispositivos",
+     "exitDelay": -0.2,
+     "triggerWord": "calendario,",
+     "triggerWordIndex": 714,
+     "triggerAudioSec": 268.5,
+     "triggerSec": 269.3,
+     "tLocal": 8.56,
+     "exitWord_": "dispositivos.",
+     "exitSec": 281.72,
+     "exitTLocal": 20.98
+    },
+    {
+     "id": "tl_b2",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Suite de oficina y fotos en tu servidor",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 96,
+     "y": 295,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "oficina",
+     "exitWord": "dispositivos",
+     "exitDelay": -0.14,
+     "triggerWord": "oficina",
+     "triggerWordIndex": 720,
+     "triggerAudioSec": 271.02,
+     "triggerSec": 271.82,
+     "tLocal": 11.08,
+     "exitWord_": "dispositivos.",
+     "exitSec": 281.78,
+     "exitTLocal": 21.04
+    },
+    {
+     "id": "tl_b3",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Apps móviles oficiales",
+     "color": "#48D6E8",
+     "icon": "·",
+     "x": 96,
+     "y": 370,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "apps",
+     "exitWord": "dispositivos",
+     "exitDelay": -0.08000000000000002,
+     "triggerWord": "apps",
+     "triggerWordIndex": 730,
+     "triggerAudioSec": 274.62,
+     "triggerSec": 275.42,
+     "tLocal": 14.68,
+     "exitWord_": "dispositivos.",
+     "exitSec": 281.84,
+     "exitTLocal": 21.1
+    },
+    {
+     "id": "tl_b4",
+     "type": "bullet",
+     "group": "bullets",
+     "text": "Reemplaza varias suscripciones a la vez",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 96,
+     "y": 445,
+     "width": 860,
+     "height": 52,
+     "fontSize": 38,
+     "animation": "spring+type",
+     "trigger": "suscripciones",
+     "exitWord": "dispositivos",
+     "exitDelay": -0.4,
+     "triggerWord": "suscripciones",
+     "triggerWordIndex": 705,
+     "triggerAudioSec": 264.9,
+     "triggerSec": 265.7,
+     "tLocal": 4.96,
+     "exitWord_": "dispositivos.",
+     "exitSec": 281.52,
+     "exitTLocal": 20.78
+    },
+    {
+     "id": "tl_diagram",
+     "type": "diagram",
+     "group": "diagrama",
+     "color": "#F4F1E8",
+     "x": 104,
+     "y": 450,
+     "width": 852,
+     "height": 249,
+     "animation": "draw-sequential",
+     "items": [
+      "1 · TUS ARCHIVOS",
+      "2 · TU NUBE",
+      "3 · TODOS TUS DISPOSITIVOS"
+     ],
+     "trigger": "dispositivos",
+     "triggerWord": "dispositivos.",
+     "triggerWordIndex": 747,
+     "triggerAudioSec": 281.12,
+     "triggerSec": 281.92,
+     "tLocal": 21.18
+    },
+    {
+     "id": "tl_band",
+     "type": "impactband",
+     "group": "impacto",
+     "label": "IMPACTO",
+     "amount": "$190 USD/AÑO + SOBERANÍA",
+     "amountColor": "#62D98B",
+     "boxColor": "#62D98B",
+     "x": 104,
+     "y": 712,
+     "width": 1712,
+     "height": 78,
+     "animation": "draw+type-60%",
+     "trigger": "doscientos",
+     "triggerWord": "doscientos",
+     "triggerWordIndex": 757,
+     "triggerAudioSec": 285.32,
+     "triggerSec": 286.12,
+     "tLocal": 25.38
+    },
+    {
+     "id": "tool_nextcloud_sosten_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 489,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "con",
+     "triggerWordIndex": 734,
+     "triggerAudioSec": 276.72,
+     "triggerSec": 277.72,
+     "tLocal": 16.98,
+     "exitSec": 281.52,
+     "exitTLocal": 20.78
+    },
+    {
+     "id": "tool_nextcloud_sosten_1",
+     "type": "separator",
+     "group": "diagrama",
+     "color": "#FFD54A",
+     "x": 184,
+     "y": 710,
+     "width": 300,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "Dropbox",
+     "triggerWordIndex": 748,
+     "triggerAudioSec": 282.52,
+     "triggerSec": 283.52,
+     "tLocal": 22.78
+    },
+    {
+     "id": "tool_nextcloud_sosten_2",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 489,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "documentos",
+     "triggerWordIndex": 737,
+     "triggerAudioSec": 278.0,
+     "triggerSec": 279.0,
+     "tLocal": 18.26,
+     "exitSec": 281.52,
+     "exitTLocal": 20.78
+    },
+    {
+     "id": "tool_nextcloud_tgap_0",
+     "type": "separator",
+     "group": "bullets",
+     "color": "#FFD54A",
+     "x": 150,
+     "y": 489,
+     "width": 240,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "todo",
+     "triggerWordIndex": 724,
+     "triggerAudioSec": 272.84,
+     "triggerSec": 273.84,
+     "tLocal": 13.1,
+     "exitSec": 281.52,
+     "exitTLocal": 20.78
+    }
+   ]
+  },
+  {
+   "id": "verdad",
+   "startSec": 293.72,
+   "endSec": 310.48,
+   "durationSec": 16.76,
+   "durationInFrames": 503,
+   "type": "verdad",
+   "title": "La verdad — dinero vs tiempo",
+   "tool": null,
+   "words": [
+    {
+     "word": "Ahora,",
+     "start": 294.02,
+     "end": 294.16
+    },
+    {
+     "word": "la",
+     "start": 294.58,
+     "end": 294.66
+    },
+    {
+     "word": "verdad",
+     "start": 294.66,
+     "end": 294.86
+    },
+    {
+     "word": "incómoda",
+     "start": 294.86,
+     "end": 295.48
+    },
+    {
+     "word": "del",
+     "start": 295.48,
+     "end": 295.64
+    },
+    {
+     "word": "auto-hospedaje.",
+     "start": 296.31,
+     "end": 296.98
+    },
+    {
+     "word": "Dejas",
+     "start": 296.98,
+     "end": 297.14
+    },
+    {
+     "word": "de",
+     "start": 297.14,
+     "end": 297.26
+    },
+    {
+     "word": "pagar",
+     "start": 297.26,
+     "end": 297.46
+    },
+    {
+     "word": "con",
+     "start": 297.46,
+     "end": 297.68
+    },
+    {
+     "word": "dinero,",
+     "start": 297.68,
+     "end": 298.02
+    },
+    {
+     "word": "pero",
+     "start": 298.34,
+     "end": 298.42
+    },
+    {
+     "word": "pagas",
+     "start": 298.42,
+     "end": 298.72
+    },
+    {
+     "word": "con",
+     "start": 298.72,
+     "end": 298.82
+    },
+    {
+     "word": "tiempo.",
+     "start": 298.82,
+     "end": 299.04
+    },
+    {
+     "word": "Tú",
+     "start": 299.74,
+     "end": 299.82
+    },
+    {
+     "word": "configuras,",
+     "start": 299.82,
+     "end": 300.46
+    },
+    {
+     "word": "actualizas",
+     "start": 300.88,
+     "end": 301.22
+    },
+    {
+     "word": "y",
+     "start": 301.22,
+     "end": 301.38
+    },
+    {
+     "word": "respaldas.",
+     "start": 301.38,
+     "end": 301.88
+    },
+    {
+     "word": "Tú",
+     "start": 302.46,
+     "end": 302.56
+    },
+    {
+     "word": "eres",
+     "start": 302.56,
+     "end": 302.82
+    },
+    {
+     "word": "el",
+     "start": 302.82,
+     "end": 302.96
+    },
+    {
+     "word": "equipo",
+     "start": 302.96,
+     "end": 303.12
+    },
+    {
+     "word": "técnico.",
+     "start": 303.12,
+     "end": 303.46
+    },
+    {
+     "word": "Si",
+     "start": 304.04,
+     "end": 304.14
+    },
+    {
+     "word": "tu",
+     "start": 304.14,
+     "end": 304.24
+    },
+    {
+     "word": "servidor",
+     "start": 304.3,
+     "end": 304.58
+    },
+    {
+     "word": "se",
+     "start": 304.58,
+     "end": 304.72
+    },
+    {
+     "word": "apaga,",
+     "start": 304.72,
+     "end": 304.96
+    },
+    {
+     "word": "tu",
+     "start": 305.32,
+     "end": 305.42
+    },
+    {
+     "word": "servicio",
+     "start": 305.42,
+     "end": 305.76
+    },
+    {
+     "word": "se",
+     "start": 305.76,
+     "end": 305.94
+    },
+    {
+     "word": "apaga.",
+     "start": 305.94,
+     "end": 306.14
+    },
+    {
+     "word": "Eso",
+     "start": 306.76,
+     "end": 306.9
+    },
+    {
+     "word": "sí:",
+     "start": 306.9,
+     "end": 307.08
+    },
+    {
+     "word": "con",
+     "start": 307.5,
+     "end": 307.62
+    },
+    {
+     "word": "Docker,",
+     "start": 307.62,
+     "end": 307.86
+    },
+    {
+     "word": "levantar",
+     "start": 308.12,
+     "end": 308.42
+    },
+    {
+     "word": "casi",
+     "start": 308.5,
+     "end": 308.62
+    },
+    {
+     "word": "todo",
+     "start": 308.62,
+     "end": 308.9
+    },
+    {
+     "word": "esto",
+     "start": 308.9,
+     "end": 309.16
+    },
+    {
+     "word": "es",
+     "start": 309.16,
+     "end": 309.32
+    },
+    {
+     "word": "un",
+     "start": 309.34,
+     "end": 309.48
+    },
+    {
+     "word": "solo",
+     "start": 309.48,
+     "end": 309.68
+    },
+    {
+     "word": "comando.",
+     "start": 309.68,
+     "end": 309.8
+    }
+   ],
+   "elements": [
+    {
+     "id": "s13_title",
+     "type": "header",
+     "group": "marco",
+     "text": "LA VERDAD DEL SELF-HOSTING",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "underlineW": 760,
+     "trigger": "verdad",
+     "triggerWord": "verdad",
+     "triggerWordIndex": 775,
+     "triggerAudioSec": 293.66,
+     "triggerSec": 294.46,
+     "tLocal": 0.74
+    },
+    {
+     "id": "s13_box",
+     "type": "box",
+     "group": "caja",
+     "color": "#F4F1E8",
+     "x": 300,
+     "y": 240,
+     "width": 840,
+     "height": 470,
+     "title": "PAGAS CON TIEMPO",
+     "titleColor": "#FF6464",
+     "animation": "draw",
+     "trigger": "tiempo",
+     "triggerWord": "tiempo.",
+     "triggerWordIndex": 787,
+     "triggerAudioSec": 297.82,
+     "triggerSec": 298.62,
+     "tLocal": 4.9,
+     "titleAt": "top"
+    },
+    {
+     "id": "s13_b1",
+     "type": "bullet",
+     "group": "caja",
+     "text": "Tú configuras",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 370,
+     "y": 330,
+     "width": 700,
+     "height": 50,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "configuras",
+     "triggerWord": "configuras,",
+     "triggerWordIndex": 789,
+     "triggerAudioSec": 298.82,
+     "triggerSec": 299.62,
+     "tLocal": 5.9
+    },
+    {
+     "id": "s13_b2",
+     "type": "bullet",
+     "group": "caja",
+     "text": "Tú actualizas",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 370,
+     "y": 400,
+     "width": 700,
+     "height": 50,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "actualizas",
+     "triggerWord": "actualizas",
+     "triggerWordIndex": 790,
+     "triggerAudioSec": 299.88,
+     "triggerSec": 300.68,
+     "tLocal": 6.96
+    },
+    {
+     "id": "s13_b3",
+     "type": "bullet",
+     "group": "caja",
+     "text": "Tú respaldas",
+     "color": "#F4F1E8",
+     "icon": "·",
+     "x": 370,
+     "y": 470,
+     "width": 700,
+     "height": 50,
+     "fontSize": 40,
+     "animation": "spring+type",
+     "trigger": "respaldas",
+     "triggerWord": "respaldas.",
+     "triggerWordIndex": 792,
+     "triggerAudioSec": 300.38,
+     "triggerSec": 301.18,
+     "tLocal": 7.46
+    },
+    {
+     "id": "s13_check",
+     "type": "bullet",
+     "group": "caja",
+     "text": "Soberanía total",
+     "color": "#62D98B",
+     "icon": "✓",
+     "x": 370,
+     "y": 560,
+     "width": 700,
+     "height": 50,
+     "fontSize": 42,
+     "animation": "spring+type",
+     "trigger": "equipo",
+     "triggerWord": "equipo",
+     "triggerWordIndex": 796,
+     "triggerAudioSec": 301.96,
+     "triggerSec": 302.76,
+     "tLocal": 9.04
+    },
+    {
+     "id": "s13_violet",
+     "type": "box",
+     "group": "violeta",
+     "color": "#A986FF",
+     "x": 1210,
+     "y": 240,
+     "width": 570,
+     "height": 262,
+     "title": "¿CUÁNDO LA NUBE OFRECE MÁS?",
+     "titleColor": "#A986FF",
+     "titleSize": 33,
+     "animation": "draw",
+     "trigger": "apaga",
+     "triggerWord": "apaga,",
+     "triggerWordIndex": 802,
+     "triggerAudioSec": 303.72,
+     "triggerSec": 304.52,
+     "tLocal": 10.8,
+     "titleAt": "top"
+    },
+    {
+     "id": "s13_v1",
+     "type": "bullet",
+     "group": "violeta",
+     "text": "Ellos actualizan y respaldan",
+     "color": "#A986FF",
+     "icon": "·",
+     "x": 1252,
+     "y": 352,
+     "width": 500,
+     "height": 48,
+     "fontSize": 33,
+     "animation": "spring+type",
+     "trigger": "Eso",
+     "triggerWord": "Eso",
+     "triggerWordIndex": 807,
+     "triggerAudioSec": 305.76,
+     "triggerSec": 306.56,
+     "tLocal": 12.84
+    },
+    {
+     "id": "s13_v2",
+     "type": "bullet",
+     "group": "violeta",
+     "text": "Tú sin equipo técnico",
+     "color": "#A986FF",
+     "icon": "·",
+     "x": 1252,
+     "y": 414,
+     "width": 500,
+     "height": 48,
+     "fontSize": 33,
+     "animation": "spring+type",
+     "trigger": "Docker",
+     "triggerWord": "Docker,",
+     "triggerWordIndex": 810,
+     "triggerAudioSec": 306.62,
+     "triggerSec": 307.42,
+     "tLocal": 13.7
+    },
+    {
+     "id": "s13_terminal",
+     "type": "terminal",
+     "group": "terminal",
+     "text": "> docker compose up -d",
+     "color": "#48D6E8",
+     "x": 1210,
+     "y": 540,
+     "width": 570,
+     "height": 90,
+     "animation": "draw+type-CPS_CODIGO",
+     "trigger": "comando",
+     "triggerWord": "es",
+     "triggerWordIndex": 815,
+     "triggerAudioSec": 308.16,
+     "triggerSec": 308.96,
+     "tLocal": 15.24,
+     "titleAt": "top"
+    },
+    {
+     "id": "s13_oneliner",
+     "type": "text",
+     "group": "terminal",
+     "kind": "titulo",
+     "text": "1 SOLO COMANDO",
+     "color": "#FFD54A",
+     "x": 1210,
+     "y": 660,
+     "width": 570,
+     "height": 44,
+     "align": "center",
+     "fontSize": 42,
+     "animation": "type",
+     "trigger": "solo",
+     "triggerWord": "un",
+     "triggerWordIndex": 816,
+     "triggerAudioSec": 308.34,
+     "triggerSec": 309.14,
+     "tLocal": 15.42
+    },
+    {
+     "id": "s13_support",
+     "type": "separator",
+     "group": "terminal",
+     "color": "#48D6E8",
+     "x": 1240,
+     "y": 520,
+     "width": 200,
+     "height": 6,
+     "animation": "draw-sostén",
+     "trigger": "Docker",
+     "triggerWord": "Docker,",
+     "triggerWordIndex": 810,
+     "triggerAudioSec": 306.62,
+     "triggerSec": 307.42,
+     "tLocal": 13.7
+    },
+    {
+     "id": "verdad_sosten_0",
+     "type": "separator",
+     "group": "marco",
+     "color": "#FFD54A",
+     "x": 110,
+     "y": 170,
+     "width": 400,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "del",
+     "triggerWordIndex": 777,
+     "triggerAudioSec": 294.48,
+     "triggerSec": 295.48,
+     "tLocal": 1.76
+    },
+    {
+     "id": "verdad_sosten_1",
+     "type": "separator",
+     "group": "marco",
+     "color": "#FFD54A",
+     "x": 110,
+     "y": 170,
+     "width": 400,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "Dejas",
+     "triggerWordIndex": 779,
+     "triggerAudioSec": 295.98,
+     "triggerSec": 296.98,
+     "tLocal": 3.26
+    }
+   ]
+  },
+  {
+   "id": "menciones",
+   "startSec": 310.48,
+   "endSec": 327.82,
+   "durationSec": 17.34,
+   "durationInFrames": 520,
+   "type": "menciones",
+   "title": "Menciones honoríficas",
+   "tool": null,
+   "words": [
+    {
+     "word": "Menciones",
+     "start": 310.78,
+     "end": 311.08
+    },
+    {
+     "word": "honoríficas.",
+     "start": 311.807,
+     "end": 312.533
+    },
+    {
+     "word": "Activepieces,",
+     "start": 312.533,
+     "end": 313.26
+    },
+    {
+     "word": "más",
+     "start": 313.26,
+     "end": 313.38
+    },
+    {
+     "word": "de",
+     "start": 313.38,
+     "end": 313.48
+    },
+    {
+     "word": "veinticinco",
+     "start": 313.72,
+     "end": 313.96
+    },
+    {
+     "word": "mil",
+     "start": 313.96,
+     "end": 314.2
+    },
+    {
+     "word": "estrellas,",
+     "start": 314.2,
+     "end": 314.5
+    },
+    {
+     "word": "para",
+     "start": 315.06,
+     "end": 315.16
+    },
+    {
+     "word": "automatizar",
+     "start": 315.16,
+     "end": 315.74
+    },
+    {
+     "word": "sin",
+     "start": 315.74,
+     "end": 315.96
+    },
+    {
+     "word": "pagar",
+     "start": 315.96,
+     "end": 316.2
+    },
+    {
+     "word": "por",
+     "start": 316.2,
+     "end": 316.4
+    },
+    {
+     "word": "cada",
+     "start": 316.4,
+     "end": 316.56
+    },
+    {
+     "word": "tarea.",
+     "start": 316.56,
+     "end": 316.8
+    },
+    {
+     "word": "Umami,",
+     "start": 317.58,
+     "end": 317.86
+    },
+    {
+     "word": "más",
+     "start": 318.28,
+     "end": 318.42
+    },
+    {
+     "word": "de",
+     "start": 318.42,
+     "end": 318.54
+    },
+    {
+     "word": "cuarenta",
+     "start": 318.54,
+     "end": 318.918
+    },
+    {
+     "word": "mil,",
+     "start": 318.918,
+     "end": 318.957
+    },
+    {
+     "word": "analítica",
+     "start": 319.52,
+     "end": 319.9
+    },
+    {
+     "word": "web",
+     "start": 319.9,
+     "end": 320.1
+    },
+    {
+     "word": "sin",
+     "start": 320.1,
+     "end": 320.34
+    },
+    {
+     "word": "cookies",
+     "start": 320.34,
+     "end": 320.6
+    },
+    {
+     "word": "invasivas.",
+     "start": 320.6,
+     "end": 321.04
+    },
+    {
+     "word": "Y",
+     "start": 321.7,
+     "end": 321.84
+    },
+    {
+     "word": "Metabase,",
+     "start": 321.84,
+     "end": 322.3
+    },
+    {
+     "word": "más",
+     "start": 322.68,
+     "end": 322.88
+    },
+    {
+     "word": "de",
+     "start": 322.88,
+     "end": 323.02
+    },
+    {
+     "word": "cincuenta",
+     "start": 323.02,
+     "end": 323.59
+    },
+    {
+     "word": "mil,",
+     "start": 323.59,
+     "end": 323.637
+    },
+    {
+     "word": "tu",
+     "start": 324.22,
+     "end": 324.32
+    },
+    {
+     "word": "inteligencia",
+     "start": 324.32,
+     "end": 324.84
+    },
+    {
+     "word": "de",
+     "start": 324.84,
+     "end": 324.96
+    },
+    {
+     "word": "negocios",
+     "start": 324.96,
+     "end": 325.32
+    },
+    {
+     "word": "corriendo",
+     "start": 325.58,
+     "end": 325.86
+    },
+    {
+     "word": "sobre",
+     "start": 325.86,
+     "end": 326.1
+    },
+    {
+     "word": "tu",
+     "start": 326.2,
+     "end": 326.3
+    },
+    {
+     "word": "propia",
+     "start": 326.3,
+     "end": 326.58
+    },
+    {
+     "word": "base",
+     "start": 326.58,
+     "end": 326.84
+    },
+    {
+     "word": "de",
+     "start": 326.86,
+     "end": 327.0
+    },
+    {
+     "word": "datos.",
+     "start": 327.0,
+     "end": 327.1
+    }
+   ],
+   "elements": [
+    {
+     "id": "s14_title",
+     "type": "header",
+     "group": "marco",
+     "text": "MENCIONES HONORÍFICAS",
+     "x": 96,
+     "y": 86,
+     "width": 1728,
+     "height": 104,
+     "animation": "type+draw",
+     "underlineW": 700,
+     "trigger": "Menciones",
+     "triggerWord": "Menciones",
+     "triggerWordIndex": 819,
+     "triggerAudioSec": 309.78,
+     "triggerSec": 310.58,
+     "tLocal": 0.1
+    },
+    {
+     "id": "s14_box",
+     "type": "box",
+     "group": "menciones",
+     "color": "#48D6E8",
+     "x": 130,
+     "y": 270,
+     "width": 1660,
+     "height": 330,
+     "animation": "draw",
+     "trigger": "Activepieces",
+     "triggerWord": "Activepieces,",
+     "triggerWordIndex": 821,
+     "triggerAudioSec": 311.533,
+     "triggerSec": 312.333,
+     "tLocal": 1.853,
+     "titleAt": "top"
+    },
+    {
+     "id": "s14_n1",
+     "type": "text",
+     "group": "menciones",
+     "kind": "titulo",
+     "text": "ACTIVEPIECES",
+     "color": "#48D6E8",
+     "x": 190,
+     "y": 330,
+     "width": 500,
+     "height": 52,
+     "fontSize": 46,
+     "animation": "type",
+     "trigger": "Activepieces",
+     "triggerWord": "Activepieces,",
+     "triggerWordIndex": 821,
+     "triggerAudioSec": 311.533,
+     "triggerSec": 312.333,
+     "tLocal": 1.853
+    },
+    {
+     "id": "s14_b1",
+     "type": "fade",
+     "group": "menciones",
+     "text": "25.8k ⭐",
+     "color": "#FFD54A",
+     "x": 190,
+     "y": 400,
+     "width": 500,
+     "height": 44,
+     "fontSize": 42,
+     "animation": "fade",
+     "trigger": "veinticinco",
+     "triggerWord": "veinticinco",
+     "triggerWordIndex": 824,
+     "triggerAudioSec": 312.72,
+     "triggerSec": 313.52,
+     "tLocal": 3.04
+    },
+    {
+     "id": "s14_v1",
+     "type": "fade",
+     "group": "menciones",
+     "text": "vs ZAPIER · sin cobro por tarea",
+     "color": "#C2C7CC",
+     "x": 190,
+     "y": 458,
+     "width": 500,
+     "height": 38,
+     "fontSize": 34,
+     "animation": "fade",
+     "trigger": "automatizar",
+     "triggerWord": "automatizar",
+     "triggerWordIndex": 828,
+     "triggerAudioSec": 314.16,
+     "triggerSec": 314.96,
+     "tLocal": 4.48
+    },
+    {
+     "id": "s14_n2",
+     "type": "text",
+     "group": "menciones",
+     "kind": "titulo",
+     "text": "UMAMI",
+     "color": "#48D6E8",
+     "x": 760,
+     "y": 330,
+     "width": 500,
+     "height": 52,
+     "fontSize": 46,
+     "animation": "type",
+     "trigger": "Umami",
+     "triggerWord": "mil",
+     "triggerWordIndex": 825,
+     "triggerAudioSec": 312.96,
+     "triggerSec": 313.76,
+     "tLocal": 3.28
+    },
+    {
+     "id": "s14_b2",
+     "type": "fade",
+     "group": "menciones",
+     "text": "40.5k ⭐",
+     "color": "#FFD54A",
+     "x": 760,
+     "y": 400,
+     "width": 500,
+     "height": 44,
+     "fontSize": 42,
+     "animation": "fade",
+     "trigger": "cuarenta",
+     "triggerWord": "cuarenta",
+     "triggerWordIndex": 837,
+     "triggerAudioSec": 317.54,
+     "triggerSec": 318.34,
+     "tLocal": 7.86
+    },
+    {
+     "id": "s14_v2",
+     "type": "fade",
+     "group": "menciones",
+     "text": "vs GOOGLE ANALYTICS · sin cookies",
+     "color": "#C2C7CC",
+     "x": 760,
+     "y": 458,
+     "width": 500,
+     "height": 38,
+     "fontSize": 34,
+     "animation": "fade",
+     "trigger": "analítica",
+     "triggerWord": "analítica",
+     "triggerWordIndex": 839,
+     "triggerAudioSec": 318.52,
+     "triggerSec": 319.32,
+     "tLocal": 8.84
+    },
+    {
+     "id": "s14_n3",
+     "type": "text",
+     "group": "menciones",
+     "kind": "titulo",
+     "text": "METABASE",
+     "color": "#48D6E8",
+     "x": 1330,
+     "y": 330,
+     "width": 400,
+     "height": 52,
+     "fontSize": 46,
+     "animation": "type",
+     "trigger": "cuarenta",
+     "triggerWord": "cuarenta",
+     "triggerWordIndex": 837,
+     "triggerAudioSec": 317.54,
+     "triggerSec": 318.34,
+     "tLocal": 7.86
+    },
+    {
+     "id": "s14_b3",
+     "type": "fade",
+     "group": "menciones",
+     "text": "50.8k ⭐",
+     "color": "#FFD54A",
+     "x": 1330,
+     "y": 400,
+     "width": 400,
+     "height": 44,
+     "fontSize": 42,
+     "animation": "fade",
+     "trigger": "Y",
+     "triggerWord": "Y",
+     "triggerWordIndex": 844,
+     "triggerAudioSec": 320.7,
+     "triggerSec": 321.5,
+     "tLocal": 11.02
+    },
+    {
+     "id": "s14_v3",
+     "type": "fade",
+     "group": "menciones",
+     "text": "vs TABLEAU · BI en tu BD",
+     "color": "#C2C7CC",
+     "x": 1330,
+     "y": 458,
+     "width": 400,
+     "height": 38,
+     "fontSize": 34,
+     "animation": "fade",
+     "trigger": "Metabase",
+     "triggerWord": "Metabase,",
+     "triggerWordIndex": 845,
+     "triggerAudioSec": 320.84,
+     "triggerSec": 321.64,
+     "tLocal": 11.16
+    },
+    {
+     "id": "menciones_sosten_0",
+     "type": "separator",
+     "group": "menciones",
+     "color": "#FFD54A",
+     "x": 800,
+     "y": 378,
+     "width": 260,
+     "height": 6,
+     "animation": "draw-sostén (regla de huecos)",
+     "triggerWord": "por",
+     "triggerWordIndex": 831,
+     "triggerAudioSec": 315.2,
+     "triggerSec": 316.2,
+     "tLocal": 5.72
+    }
+   ]
+  },
+  {
+   "id": "closing",
+   "startSec": 327.82,
+   "endSec": 346.67,
+   "durationSec": 18.85,
+   "durationInFrames": 566,
+   "type": "closing",
+   "title": "Cierre — recapitulación y CTA",
+   "tool": null,
+   "words": [
+    {
+     "word": "En",
+     "start": 328.12,
+     "end": 328.22
+    },
+    {
+     "word": "dos",
+     "start": 328.39,
+     "end": 328.57
+    },
+    {
+     "word": "mil",
+     "start": 328.57,
+     "end": 328.74
+    },
+    {
+     "word": "veintisiete",
+     "start": 328.74,
+     "end": 328.91
+    },
+    {
+     "word": "ya",
+     "start": 328.91,
+     "end": 329.12
+    },
+    {
+     "word": "no",
+     "start": 329.12,
+     "end": 329.22
+    },
+    {
+     "word": "tienes",
+     "start": 329.22,
+     "end": 329.4
+    },
+    {
+     "word": "que",
+     "start": 329.4,
+     "end": 329.56
+    },
+    {
+     "word": "alquilar",
+     "start": 329.56,
+     "end": 329.9
+    },
+    {
+     "word": "tu",
+     "start": 329.9,
+     "end": 330.04
+    },
+    {
+     "word": "vida",
+     "start": 330.08,
+     "end": 330.22
+    },
+    {
+     "word": "digital",
+     "start": 330.22,
+     "end": 330.6
+    },
+    {
+     "word": "por",
+     "start": 330.6,
+     "end": 330.8
+    },
+    {
+     "word": "partes.",
+     "start": 330.8,
+     "end": 330.9
+    },
+    {
+     "word": "La",
+     "start": 331.72,
+     "end": 331.82
+    },
+    {
+     "word": "tecnología",
+     "start": 331.82,
+     "end": 332.26
+    },
+    {
+     "word": "más",
+     "start": 332.26,
+     "end": 332.54
+    },
+    {
+     "word": "avanzada",
+     "start": 332.54,
+     "end": 332.98
+    },
+    {
+     "word": "del",
+     "start": 332.98,
+     "end": 333.14
+    },
+    {
+     "word": "mundo",
+     "start": 333.14,
+     "end": 333.38
+    },
+    {
+     "word": "puede",
+     "start": 333.54,
+     "end": 333.64
+    },
+    {
+     "word": "correr",
+     "start": 333.64,
+     "end": 333.96
+    },
+    {
+     "word": "en",
+     "start": 333.96,
+     "end": 334.16
+    },
+    {
+     "word": "una",
+     "start": 334.16,
+     "end": 334.3
+    },
+    {
+     "word": "máquina",
+     "start": 334.3,
+     "end": 334.62
+    },
+    {
+     "word": "de",
+     "start": 334.62,
+     "end": 334.86
+    },
+    {
+     "word": "diez",
+     "start": 334.86,
+     "end": 335.16
+    },
+    {
+     "word": "dólares",
+     "start": 335.16,
+     "end": 335.44
+    },
+    {
+     "word": "al",
+     "start": 335.44,
+     "end": 335.7
+    },
+    {
+     "word": "mes",
+     "start": 335.7,
+     "end": 335.86
+    },
+    {
+     "word": "que",
+     "start": 335.86,
+     "end": 336.26
+    },
+    {
+     "word": "tú",
+     "start": 336.26,
+     "end": 336.48
+    },
+    {
+     "word": "controlas.",
+     "start": 336.48,
+     "end": 336.98
+    },
+    {
+     "word": "Si",
+     "start": 337.58,
+     "end": 337.68
+    },
+    {
+     "word": "esta",
+     "start": 337.68,
+     "end": 337.84
+    },
+    {
+     "word": "lista",
+     "start": 337.84,
+     "end": 338.02
+    },
+    {
+     "word": "te",
+     "start": 338.02,
+     "end": 338.2
+    },
+    {
+     "word": "ahorró",
+     "start": 338.2,
+     "end": 338.44
+    },
+    {
+     "word": "tu",
+     "start": 338.44,
+     "end": 338.54
+    },
+    {
+     "word": "próxima",
+     "start": 338.62,
+     "end": 338.82
+    },
+    {
+     "word": "factura,",
+     "start": 338.82,
+     "end": 339.22
+    },
+    {
+     "word": "suscríbete:",
+     "start": 339.56,
+     "end": 339.98
+    },
+    {
+     "word": "cada",
+     "start": 340.52,
+     "end": 340.62
+    },
+    {
+     "word": "semana,",
+     "start": 340.62,
+     "end": 340.94
+    },
+    {
+     "word": "más",
+     "start": 340.94,
+     "end": 341.48
+    },
+    {
+     "word": "herramientas",
+     "start": 341.48,
+     "end": 341.96
+    },
+    {
+     "word": "libres",
+     "start": 341.96,
+     "end": 342.24
+    },
+    {
+     "word": "explicadas",
+     "start": 342.24,
+     "end": 342.8
+    },
+    {
+     "word": "en",
+     "start": 342.8,
+     "end": 342.96
+    },
+    {
+     "word": "pizarrón.",
+     "start": 342.96,
+     "end": 343.22
+    }
+   ],
+   "elements": [
+    {
+     "id": "cl_box",
+     "type": "box",
+     "group": "caja2027",
+     "color": "#62D98B",
+     "x": 300,
+     "y": 220,
+     "width": 1320,
+     "height": 202,
+     "animation": "draw+exit",
+     "trigger": "En",
+     "exitWord": "suscríbete",
+     "exitDelay": -0.5,
+     "triggerWord": "En",
+     "triggerWordIndex": 861,
+     "triggerAudioSec": 327.12,
+     "triggerSec": 327.92,
+     "tLocal": 0.1,
+     "exitWord_": "suscríbete:",
+     "exitSec": 338.86,
+     "exitTLocal": 11.04,
+     "titleAt": "top"
+    },
+    {
+     "id": "cl_2027_support",
+     "type": "separator",
+     "group": "caja2027",
+     "color": "#FFD54A",
+     "x": 540,
+     "y": 404,
+     "width": 840,
+     "height": 6,
+     "animation": "draw-sostén (bajo la caja)",
+     "trigger": "tecnología",
+     "exitWord": "suscríbete",
+     "exitDelay": -0.5,
+     "triggerWord": "tecnología",
+     "triggerWordIndex": 876,
+     "triggerAudioSec": 330.82,
+     "triggerSec": 331.62,
+     "tLocal": 3.8,
+     "exitWord_": "suscríbete:",
+     "exitSec": 338.86,
+     "exitTLocal": 11.04
+    },
+    {
+     "id": "cl_boxtext",
+     "type": "text",
+     "group": "caja2027",
+     "kind": "titulo",
+     "text": "EN 2027 YA NO ALQUILAS\nTU VIDA DIGITAL POR PARTES",
+     "color": "#62D98B",
+     "x": 300,
+     "y": 252,
+     "width": 1320,
+     "height": 130,
+     "align": "center",
+     "fontSize": 52,
+     "animation": "type-desde-60%-del-trazo",
+     "trigger": "En",
+     "triggerDelay": 0.33,
+     "exitWord": "suscríbete",
+     "exitDelay": -0.5,
+     "triggerWord": "En",
+     "triggerWordIndex": 861,
+     "triggerAudioSec": 327.12,
+     "triggerSec": 328.25,
+     "tLocal": 0.43,
+     "exitWord_": "suscríbete:",
+     "exitSec": 338.86,
+     "exitTLocal": 11.04
+    },
+    {
+     "id": "cl_recap",
+     "type": "recap",
+     "group": "recap",
+     "color": "#F4F1E8",
+     "x": 96,
+     "y": 430,
+     "width": 1728,
+     "height": 148,
+     "stagger": 0.35,
+     "animation": "check-spring+type (sin pre-revelado gris)",
+     "items": [
+      "Stirling-PDF",
+      "Ghost",
+      "Firefly III",
+      "Audiobookshelf",
+      "Navidrome",
+      "Vaultwarden",
+      "Paperless-ngx",
+      "Home Assistant",
+      "Jellyfin",
+      "Nextcloud"
+     ],
+     "trigger": "avanzada",
+     "exitWord": "ahorró",
+     "triggerWord": "avanzada",
+     "triggerWordIndex": 878,
+     "triggerAudioSec": 331.54,
+     "triggerSec": 332.34,
+     "tLocal": 4.52,
+     "exitWord_": "ahorró",
+     "exitSec": 338.0,
+     "exitTLocal": 10.18
+    },
+    {
+     "id": "cl_amount",
+     "type": "fade",
+     "group": "monto",
+     "text": "CORRE EN UNA MÁQUINA DE $10/MES · TÚ CONTROLAS",
+     "color": "#48D6E8",
+     "x": 96,
+     "y": 620,
+     "width": 1728,
+     "height": 48,
+     "align": "center",
+     "fontSize": 42,
+     "animation": "fade",
+     "trigger": "máquina",
+     "exitWord": "suscríbete",
+     "triggerWord": "máquina",
+     "triggerWordIndex": 885,
+     "triggerAudioSec": 333.3,
+     "triggerSec": 334.1,
+     "tLocal": 6.28,
+     "exitWord_": "suscríbete:",
+     "exitSec": 339.36,
+     "exitTLocal": 11.54
+    },
+    {
+     "id": "cl_terminal",
+     "type": "terminal",
+     "group": "terminal",
+     "text": "> docker compose up -d",
+     "color": "#48D6E8",
+     "x": 560,
+     "y": 672,
+     "width": 800,
+     "height": 92,
+     "animation": "draw+type-CPS_CODIGO",
+     "trigger": "controlas",
+     "shrinkWord": "suscríbete",
+     "triggerWord": "controlas.",
+     "triggerWordIndex": 893,
+     "triggerAudioSec": 335.48,
+     "triggerSec": 336.28,
+     "tLocal": 8.46,
+     "shrinkSec": 339.36,
+     "shrinkTLocal": 11.54
+    },
+    {
+     "id": "cl_reflect",
+     "type": "fade",
+     "group": "pregunta",
+     "text": "¿TU VIDA DIGITAL: ALQUILADA… O TUYA?",
+     "color": "#A986FF",
+     "x": 96,
+     "y": 420,
+     "width": 1728,
+     "height": 52,
+     "align": "center",
+     "fontSize": 44,
+     "animation": "fade",
+     "trigger": "ahorró",
+     "triggerDelay": 0.36666666666666664,
+     "triggerWord": "ahorró",
+     "triggerWordIndex": 898,
+     "triggerAudioSec": 337.2,
+     "triggerSec": 338.367,
+     "tLocal": 10.547
+    },
+    {
+     "id": "cl_cta",
+     "type": "cta",
+     "group": "cta",
+     "text": "SUSCRÍBETE · MÁS HERRAMIENTAS LIBRES EN PIZARRÓN",
+     "pulseWord": "PIZARRÓN",
+     "x": 96,
+     "y": 505,
+     "width": 1728,
+     "height": 64,
+     "animation": "type+underline-synced+microloop",
+     "trigger": "suscríbete",
+     "triggerWord": "suscríbete:",
+     "triggerWordIndex": 902,
+     "triggerAudioSec": 338.56,
+     "triggerSec": 339.36,
+     "tLocal": 11.54,
+     "pulseTriggerWord": "pizarrón.",
+     "pulseTriggerWordIndex": 910,
+     "pulseSec": 342.76,
+     "pulseTLocal": 14.94
+    },
+    {
+     "id": "cl_progress",
+     "type": "progress",
+     "group": "marco",
+     "position": 10,
+     "x": 1796,
+     "y": 232,
+     "width": 28,
+     "height": 500,
+     "animation": "fade",
+     "trigger": "veintisiete",
+     "triggerWord": "veintisiete",
+     "triggerWordIndex": 864,
+     "triggerAudioSec": 327.74,
+     "triggerSec": 328.54,
+     "tLocal": 0.72
+    },
+    {
+     "id": "closing_tgap_0",
+     "type": "separator",
+     "group": "caja2027",
+     "color": "#FFD54A",
+     "x": 340,
+     "y": 378,
+     "width": 260,
+     "height": 6,
+     "animation": "draw-sostén (S-4: gap de triggers)",
+     "triggerWord": "vida",
+     "triggerWordIndex": 871,
+     "triggerAudioSec": 329.08,
+     "triggerSec": 330.08,
+     "tLocal": 2.26,
+     "exitSec": 338.86,
+     "exitTLocal": 11.04
+    }
+   ]
+  }
+ ],
+ "rulesLog": [
+  "tool_firefly: anchor 'presupuesto' → 'YNAB' (dwell del beat de estrellas)",
+  "tool_shelf: b1 'audiolibrería' → 'guardas' (sale el beat de estrellas antes)",
+  "tool_vault: anchor 'Bitwarden' → 'escrito' (dwell del beat de estrellas)",
+  "tool_vault: b1 'Rust' → 'tan' (sale el beat de estrellas antes)",
+  "tool_paperless: anchor 'facturas' → 'escaneados' (dwell del beat de estrellas)",
+  "tool_paperless: b1 'escaneados' → 'reconocimiento' (sale el beat de estrellas antes)",
+  "tool_paperless: producto sale con el diagrama (check tardío en col. derecha)",
+  "tool_hass: b1 'integraciones' → 'cámaras' (sale el beat de estrellas antes)",
+  "tool_hass: producto sale con el diagrama (check tardío en col. derecha)",
+  "tool_jellyfin: anchor 'Netflix' → 'películas' (dwell del beat de estrellas)",
+  "tool_jellyfin: b1 'películas' → 'series' (sale el beat de estrellas antes)",
+  "tool_jellyfin: producto sale con el diagrama (check tardío en col. derecha)",
+  "hook/hk_item1: trigger 'Netflix.' → 'vida' (caja sin vacío > 1,0 s)",
+  "regla/s2_check1: trigger 'servidor,' → 'solo' (caja sin vacío > 1,0 s)",
+  "tool_ghost/tl_diagram: trigger 'suscriptores' → 'terceros.' (fin de tecleo ≤ end−0,5)",
+  "tool_ghost/tl_band: trigger 'negocio' → 'suscriptores' (fin de tecleo ≤ end−0,5)",
+  "tool_firefly/tl_b4: trigger 'suscripción.' → 'ver.' (fin de tecleo ≤ end−0,5)",
+  "tool_firefly/tl_b4: trigger 'ver.' → 'tablero' (dwell ≥ 2,0 s)",
+  "tool_navidrome/tl_diagram: trigger 'mes.' → 'dólares' (fin de tecleo ≤ end−0,5)",
+  "tool_navidrome/tl_b3: trigger 'reproductor' → 'cualquier' (swap con aire)",
+  "tool_vault/tl_b4: trigger 'filtración' → 'al' (dwell ≥ 2,0 s)",
+  "tool_paperless/tl_b4: trigger 'entrenan' → 'documentos' (fin de tecleo ≤ end−0,5)",
+  "tool_paperless/tl_b4: trigger 'documentos' → 'año' (dwell ≥ 2,0 s)",
+  "tool_hass/tl_band: trigger 'control.' → 'el' (fin de tecleo ≤ end−0,5)",
+  "tool_jellyfin/tl_b4: trigger 'desaparece' → 'y' (dwell ≥ 2,0 s)",
+  "verdad/s13_terminal: trigger 'comando.' → 'es' (fin de tecleo ≤ end−0,5)",
+  "verdad/s13_oneliner: trigger 'solo' → 'un' (fin de tecleo ≤ end−0,5)",
+  "verdad/s13_violet: altura +12px (hijo s13_v2 a <20 px del borde interior)",
+  "menciones/s14_n2: trigger 'Umami,' → 'mil' (caja sin vacío > 1,0 s)",
+  "closing/cl_box: altura +32px (hijo cl_boxtext a <20 px del borde interior)"
+ ]
+}
